@@ -14,8 +14,16 @@ st.set_page_config(page_title="Asnaf Student Risk Checker", page_icon="🎓", la
 
 @st.cache_resource
 def load_model():
-    with open("risk_model.pkl", "rb") as f:
-        return pickle.load(f)
+    """Load the saved model. If the file is missing or was saved with other library versions,
+    train the same model again from the dataset (takes about a second)."""
+    try:
+        with open("risk_model.pkl", "rb") as f:
+            bundle = pickle.load(f)
+        bundle["pipeline"].predict_proba(pd.read_csv("sample_students.csv", keep_default_na=False, na_values=[""]))
+        return bundle
+    except Exception:
+        from train_model import build_bundle
+        return build_bundle()[0]
 
 
 bundle = load_model()
