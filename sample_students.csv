@@ -1,0 +1,21 @@
+household_size,dependents,income,coursework_mark,attendance_rate,submission_rate,support_home,internet_quality,stress,motivation,teacher_support,gender,residence,zakat_assistance,part_time_work,device_access,parents_education,parents_employment,cocurricular,education_level,other_funding
+4,2,2120.0,39,79,77,2.0,2.0,4.0,4.0,3.0,Female,Rural,Received,No,Yes,Primary,One,Low,University,None
+5,2,2240.0,62,97,92,4.0,5.0,2.0,5.0,4.0,Male,Urban,Received,No,Yes,Primary,,High,Secondary,Scholarship
+5,2,2940.0,61,96,100,5.0,2.0,2.0,1.0,2.0,Male,Rural,Received,No,Yes,Secondary,Both,None,Secondary,None
+5,2,2030.0,93,100,98,5.0,2.0,3.0,5.0,3.0,Female,Rural,Received,No,No,None,One,High,Primary,None
+5,2,2560.0,75,95,98,2.0,4.0,2.0,3.0,5.0,Female,Urban,Not received,No,Yes,Secondary,Both,Low,Secondary,None
+7,5,2330.0,50,88,87,4.0,4.0,5.0,1.0,1.0,Male,Rural,Not received,Yes,Yes,None,One,None,University,Loan
+6,5,2220.0,60,91,94,5.0,5.0,2.0,3.0,3.0,Male,Urban,Received,No,No,Secondary,None,Low,Primary,Scholarship
+7,3,2180.0,67,90,97,4.0,3.0,1.0,4.0,5.0,Male,Urban,Not received,No,No,None,One,High,Primary,None
+6,3,1560.0,68,89,92,1.0,5.0,4.0,1.0,3.0,Female,Rural,Not received,Yes,Yes,None,One,None,University,Loan
+5,1,1860.0,39,69,82,3.0,4.0,2.0,2.0,3.0,Female,Urban,Received,No,Yes,Secondary,Both,None,University,None
+5,4,2250.0,79,95,95,5.0,5.0,2.0,3.0,5.0,Female,Urban,Not received,No,Yes,Secondary,None,High,University,Loan
+4,2,2180.0,52,85,84,5.0,2.0,3.0,5.0,3.0,Male,Rural,Not received,No,Yes,None,Both,Low,Secondary,None
+5,4,2950.0,76,99,93,4.0,3.0,4.0,2.0,4.0,Female,Rural,Not received,No,No,Secondary,Both,None,Primary,None
+9,4,1360.0,35,84,90,1.0,5.0,4.0,2.0,5.0,Female,Rural,Received,Yes,Yes,Primary,One,None,Secondary,None
+12,8,1080.0,51,97,78,3.0,1.0,3.0,3.0,1.0,Female,Rural,Received,No,No,Primary,None,None,Secondary,Scholarship
+5,2,1990.0,66,95,100,3.0,3.0,4.0,2.0,3.0,Female,Urban,Received,No,Yes,Secondary,One,Low,University,None
+6,2,3240.0,76,88,98,3.0,5.0,2.0,5.0,5.0,Female,Rural,Received,No,Yes,Secondary,Both,Low,Secondary,None
+8,3,1290.0,84,93,94,2.0,4.0,2.0,5.0,,Female,Rural,Received,No,Yes,Primary,One,None,Secondary,None
+8,5,1360.0,76,100,100,4.0,2.0,4.0,,3.0,Male,Rural,Received,No,Yes,Secondary,One,Low,Secondary,None
+4,2,1950.0,60,93,100,4.0,3.0,5.0,2.0,4.0,Female,Rural,Received,No,No,None,One,None,Secondary,None

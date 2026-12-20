@@ -1,0 +1,1001 @@
+student_id,education_level,gender,age,residence,household_size,dependents,income,zakat_assistance,other_funding,part_time_work,parents_education,parents_employment,support_home,device_access,internet_quality,stress,motivation,teacher_support,coursework_mark,attendance_rate,submission_rate,cocurricular,final_mark,semester_gpa,at_risk
+S0001,Primary,Male,10,Urban,9,4,,Not received,Scholarship,No,Primary,None,5,Yes,4,2,4,2,82,100,90,None,89.0,,0
+S0002,Primary,Female,12,Rural,6,5,1860.0,Not received,None,No,None,One,2,No,3,3,2,4,39,90,87,Low,16.0,,1
+S0003,Secondary,Male,14,Rural,7,2,2040.0,Received,Scholarship,No,Primary,None,5,No,2,2,5,5,84,96,98,None,72.0,,0
+S0004,Primary,Male,10,Urban,5,1,3320.0,Received,None,No,Secondary,Both,5,Yes,5,3,4,,63,89,97,Low,59.0,,0
+S0005,Primary,Female,10,Rural,4,1,1530.0,Received,Scholarship,No,Primary,One,5,No,2,3,4,3,65,100,95,Low,63.0,,0
+S0006,Primary,Male,8,Rural,6,2,2080.0,Not received,None,No,Primary,One,4,No,2,2,3,2,77,98,87,Low,72.0,,0
+S0007,Primary,Female,12,Rural,6,4,1520.0,Received,Scholarship,No,None,One,3,No,4,3,3,3,76,100,93,Low,64.0,,0
+S0008,Secondary,Male,14,Rural,10,8,2170.0,Not received,Scholarship,No,Secondary,Both,3,No,1,4,5,2,65,97,87,Low,66.0,,0
+S0009,University,Female,19,Urban,7,3,1500.0,Not received,None,Yes,None,One,3,Yes,5,5,4,1,76,93,95,None,,3.27,0
+S0010,Secondary,Male,14,Rural,5,1,1970.0,Not received,None,Yes,None,One,3,Yes,2,3,5,1,63,86,89,Low,53.0,,0
+S0011,University,Male,20,Rural,6,3,2950.0,Not received,Scholarship,No,Secondary,Both,1,Yes,3,1,2,4,73,92,88,None,,4.0,0
+S0012,University,Male,21,Rural,8,3,2260.0,Not received,Scholarship,No,Primary,None,4,Yes,4,5,3,2,24,76,82,High,,1.07,1
+S0013,Primary,Male,9,Rural,6,2,1420.0,Received,None,No,Secondary,None,,No,4,4,4,3,79,98,97,High,74.0,,0
+S0014,University,Male,20,Urban,6,2,2120.0,Not received,None,No,Primary,One,1,Yes,5,5,,3,72,83,91,Low,,2.13,0
+S0015,Primary,Female,11,Urban,4,2,3500.0,Not received,None,No,Secondary,Both,4,No,5,1,4,3,79,97,100,High,78.0,,0
+S0016,Secondary,Male,17,Urban,7,2,2520.0,Not received,None,No,Secondary,One,4,Yes,3,1,3,5,84,100,86,Low,65.0,,0
+S0017,Secondary,Male,17,Urban,7,3,2820.0,Not received,None,No,Primary,One,4,No,4,4,5,4,47,86,95,High,34.0,,1
+S0018,Secondary,Male,14,Rural,5,2,,Received,None,No,Tertiary,Both,5,Yes,3,4,3,4,74,97,98,None,60.0,,0
+S0019,University,Male,22,Rural,6,4,,Not received,None,No,,One,3,Yes,1,2,5,4,58,91,93,Low,,2.93,0
+S0020,University,Female,19,Urban,8,4,,Received,None,No,Primary,One,2,Yes,3,5,3,2,53,77,85,Low,,2.2,0
+S0021,University,Female,21,Rural,6,3,2590.0,Not received,None,No,Secondary,Both,2,Yes,,4,4,3,54,69,71,Low,,2.33,0
+S0022,Primary,Female,9,Rural,11,6,1390.0,Received,None,No,Primary,One,1,No,2,2,2,1,69,98,81,Low,41.0,,0
+S0023,University,Male,20,Rural,3,0,2040.0,Received,Loan,No,Primary,Both,3,Yes,3,3,2,3,69,94,80,Low,,4.0,0
+S0024,University,Female,22,Urban,9,7,3500.0,Not received,None,No,Primary,Both,2,Yes,5,3,3,5,68,89,91,None,,2.67,0
+S0025,University,Female,21,Rural,6,1,2640.0,Received,Loan,Yes,Secondary,,2,Yes,3,3,3,5,54,79,87,Low,,2.73,0
+S0026,University,Female,21,Rural,4,3,2300.0,Received,None,Yes,Primary,Both,4,Yes,4,3,2,3,58,81,88,Low,,2.47,0
+S0027,Primary,Female,10,Rural,6,5,1550.0,Received,None,No,Primary,One,3,Yes,4,3,2,1,50,85,83,None,44.0,,0
+S0028,Secondary,Male,17,Rural,6,4,1630.0,Received,None,No,Primary,Both,,No,5,2,3,4,67,93,100,High,63.0,,0
+S0029,Secondary,Female,16,Urban,7,4,1830.0,Received,None,No,Primary,Both,4,Yes,3,4,5,2,75,91,98,None,61.0,,0
+S0030,Primary,Male,7,Rural,9,2,1500.0,Received,Scholarship,No,None,None,3,Yes,4,3,3,5,56,93,100,Low,60.0,,0
+S0031,Primary,Male,7,Rural,5,2,2350.0,Received,None,No,Secondary,One,3,No,2,4,3,3,56,92,98,High,47.0,,0
+S0032,University,Male,22,Rural,5,1,,Not received,Loan,Yes,Primary,One,3,Yes,2,3,3,5,70,82,94,Low,,3.2,0
+S0033,Primary,Male,12,Rural,4,2,2430.0,Not received,None,No,Primary,Both,3,Yes,4,1,3,3,59,89,95,None,51.0,,0
+S0034,University,Female,21,Rural,5,0,1110.0,Received,Scholarship,No,Secondary,One,4,Yes,4,3,5,4,60,85,88,Low,,3.93,0
+S0035,Primary,Male,9,Urban,5,3,2070.0,Received,Scholarship,No,Secondary,Both,4,No,4,2,3,4,73,91,89,Low,62.0,,0
+S0036,University,Male,21,Rural,6,3,2170.0,Received,Scholarship,No,Secondary,One,3,No,4,4,5,3,67,79,87,Low,,3.07,0
+S0037,Secondary,Female,16,Rural,5,4,1700.0,Received,None,No,Primary,None,3,Yes,3,3,2,2,67,90,99,Low,62.0,,0
+S0038,University,Female,19,Urban,6,2,2530.0,Received,None,No,Secondary,Both,4,Yes,2,3,5,3,54,79,94,Low,,2.53,0
+S0039,University,Female,21,Rural,7,5,1770.0,Not received,Loan,Yes,Secondary,None,4,No,1,4,3,3,51,81,90,None,,0.8,1
+S0040,University,Female,20,Urban,8,4,2600.0,Not received,Scholarship,Yes,None,None,5,No,4,5,3,,69,90,87,None,,2.74,0
+S0041,Primary,Male,7,Rural,4,3,2620.0,Not received,None,No,Primary,One,3,Yes,4,1,3,,67,93,87,High,63.0,,0
+S0042,Secondary,Female,14,Rural,5,3,2270.0,Received,Scholarship,No,None,One,2,Yes,3,2,4,3,52,87,97,Low,49.0,,0
+S0043,Primary,Male,11,Rural,3,1,3500.0,Not received,None,No,Primary,Both,5,Yes,5,3,3,2,80,98,96,None,78.0,,0
+S0044,Primary,Female,11,Rural,6,5,2280.0,Received,None,No,Secondary,None,4,No,5,2,3,3,67,90,100,None,63.0,,0
+S0045,Primary,Female,7,Rural,4,2,1410.0,Received,Scholarship,No,None,None,1,No,5,2,2,2,66,93,91,Low,50.0,,0
+S0046,University,Male,20,Urban,10,4,1610.0,Not received,None,No,Secondary,One,4,Yes,3,1,5,3,74,100,87,High,,4.0,0
+S0047,Secondary,Male,17,Urban,8,5,1760.0,Not received,None,No,None,One,3,Yes,3,2,5,2,59,91,83,Low,66.0,,0
+S0048,Secondary,Female,17,Rural,11,4,1000.0,Received,None,No,Primary,Both,4,No,1,3,1,3,78,96,89,None,59.0,,0
+S0049,University,Male,22,Rural,4,1,1720.0,Not received,Scholarship,Yes,Primary,Both,5,Yes,3,4,4,1,71,89,87,Low,,2.4,0
+S0050,Secondary,Male,13,Rural,6,2,2070.0,Received,Scholarship,No,Secondary,One,4,No,5,3,4,2,71,96,81,Low,57.0,,0
+S0051,University,Female,19,Rural,7,4,1970.0,Received,Scholarship,Yes,Primary,Both,2,Yes,5,4,1,4,59,89,88,None,,3.07,0
+S0052,University,Female,22,Urban,9,3,1340.0,Received,Loan,Yes,Primary,None,2,Yes,,4,5,4,68,82,84,High,,2.6,0
+S0053,Secondary,Female,17,Urban,6,2,1640.0,Received,None,No,Primary,None,5,Yes,5,1,2,1,54,94,87,None,44.0,,0
+S0054,University,Female,24,Urban,8,4,1690.0,Not received,Scholarship,No,None,One,4,No,3,3,2,3,63,82,96,Low,,3.33,0
+S0055,University,Female,21,Rural,6,3,1670.0,Received,Scholarship,No,None,One,3,Yes,4,3,4,3,70,91,91,,,3.47,0
+S0056,University,Female,20,Urban,3,1,2530.0,Not received,None,Yes,Tertiary,Both,5,Yes,3,4,2,2,78,93,93,Low,,3.87,0
+S0057,Secondary,Male,14,Rural,6,3,1090.0,Received,None,Yes,None,None,3,Yes,1,2,4,4,82,91,89,High,47.0,,0
+S0058,Primary,Female,9,Urban,6,3,2360.0,Not received,None,No,Tertiary,Both,2,Yes,3,3,1,4,66,88,96,Low,53.0,,0
+S0059,Secondary,Female,13,Urban,3,2,2300.0,Received,None,No,Secondary,None,2,Yes,5,5,2,2,42,89,73,Low,42.0,,0
+S0060,University,Female,20,Urban,9,5,2140.0,Received,Loan,No,None,One,1,No,2,4,4,1,51,82,87,None,,2.47,0
+S0061,Secondary,Male,15,Rural,6,4,1500.0,Received,None,No,Primary,None,5,Yes,4,3,3,,62,89,83,Low,41.0,,0
+S0062,Primary,Male,10,Rural,7,3,2240.0,Received,Scholarship,No,Secondary,Both,5,No,5,5,,3,70,91,97,Low,59.0,,0
+S0063,Secondary,Female,17,Rural,5,3,1370.0,Received,Scholarship,No,Primary,None,4,Yes,5,2,2,3,57,86,89,Low,55.0,,0
+S0064,Primary,Male,10,Rural,8,4,,Received,None,No,Tertiary,One,,No,4,2,4,5,45,88,91,,36.0,,1
+S0065,Secondary,Female,16,Urban,3,2,1360.0,Received,None,No,Tertiary,One,4,Yes,5,,1,1,46,81,86,Low,36.0,,1
+S0066,Secondary,Male,16,Urban,6,2,1700.0,Received,None,No,None,Both,3,Yes,5,5,2,2,57,92,84,None,49.0,,0
+S0067,Secondary,Female,14,Rural,8,5,2330.0,Not received,None,Yes,,One,3,No,5,3,5,4,61,91,89,Low,56.0,,0
+S0068,Secondary,Female,13,Rural,5,1,1990.0,Received,None,No,None,Both,4,No,3,2,5,1,76,91,90,High,64.0,,0
+S0069,Primary,Female,7,Urban,4,1,2900.0,Not received,None,No,Secondary,Both,4,Yes,5,3,3,3,59,94,88,Low,63.0,,0
+S0070,University,Male,19,Urban,5,1,2250.0,Received,None,Yes,Secondary,One,1,Yes,3,2,3,5,57,85,82,Low,,3.2,0
+S0071,University,Female,19,Rural,3,1,2790.0,Not received,Loan,No,None,None,2,Yes,2,1,5,4,69,89,90,Low,,2.8,0
+S0072,Secondary,Male,13,Rural,4,2,1210.0,Received,None,No,None,None,3,No,2,3,3,3,31,86,76,None,18.0,,1
+S0073,University,Female,26,Rural,6,3,3500.0,Not received,Scholarship,No,Primary,Both,5,Yes,4,4,3,3,70,99,86,Low,,3.8,0
+S0074,Secondary,Male,14,Rural,8,2,970.0,Received,None,No,,One,3,No,4,3,4,3,44,89,77,None,32.0,,1
+S0075,Primary,Female,8,Urban,6,3,2400.0,Not received,None,No,Primary,Both,4,Yes,5,1,3,4,58,92,90,High,76.0,,0
+S0076,University,Male,25,Rural,7,1,1140.0,Received,Scholarship,No,None,Both,2,No,2,3,5,3,44,83,84,Low,,0.73,1
+S0077,Secondary,Male,15,Rural,8,5,1360.0,Received,None,No,Secondary,One,4,Yes,2,4,,3,76,100,100,Low,73.0,,0
+S0078,Primary,Male,7,Rural,7,5,2180.0,Received,None,No,None,None,4,Yes,1,3,2,4,52,91,86,None,36.0,,1
+S0079,Primary,Male,7,Rural,4,1,1990.0,Not received,None,No,Primary,One,4,No,5,1,5,2,60,95,89,Low,64.0,,0
+S0080,Secondary,Male,15,Urban,8,6,3500.0,Not received,None,No,Tertiary,Both,4,Yes,,2,3,4,97,96,100,None,91.0,,0
+S0081,University,Female,22,Rural,8,3,1810.0,Received,None,Yes,None,Both,3,Yes,5,5,3,4,51,87,91,Low,,2.6,0
+S0082,Primary,Female,7,Rural,5,3,2450.0,Received,None,No,,Both,4,No,3,2,3,2,64,99,94,Low,72.0,,0
+S0083,University,Female,19,Urban,8,5,1660.0,Not received,Loan,No,Primary,One,1,Yes,3,3,2,2,76,91,75,None,,2.93,0
+S0084,Secondary,Male,14,Urban,7,3,1660.0,Received,Scholarship,No,Tertiary,One,5,No,2,2,4,4,30,82,90,Low,29.0,,1
+S0085,Secondary,Female,17,Rural,8,3,2030.0,Not received,Scholarship,No,Primary,None,3,No,3,3,2,4,58,83,75,High,40.0,,0
+S0086,Primary,Male,10,Rural,4,3,3150.0,Received,None,No,None,Both,,Yes,4,2,5,2,88,99,93,High,88.0,,0
+S0087,Primary,Male,10,Rural,8,4,1610.0,Received,Scholarship,No,Primary,One,5,No,4,3,,3,60,91,90,High,62.0,,0
+S0088,Primary,Male,11,Rural,6,2,2340.0,Not received,Scholarship,No,Primary,One,5,Yes,4,3,4,3,72,96,89,High,71.0,,0
+S0089,Secondary,Male,14,Rural,5,4,2300.0,Not received,None,No,Secondary,Both,3,Yes,,4,3,2,70,98,82,None,68.0,,0
+S0090,Secondary,Male,17,Rural,7,2,1910.0,Not received,None,No,Primary,Both,2,Yes,4,3,2,3,53,91,84,High,46.0,,0
+S0091,Secondary,Female,15,Rural,3,2,2890.0,Not received,None,No,,None,3,Yes,3,2,2,1,55,93,91,Low,35.0,,1
+S0092,Primary,Female,11,Rural,7,3,1320.0,Not received,None,No,Primary,One,3,Yes,3,2,5,3,69,95,97,High,75.0,,0
+S0093,Secondary,Female,13,Rural,6,3,2620.0,Not received,None,No,Tertiary,Both,4,Yes,4,2,3,2,62,94,82,None,45.0,,0
+S0094,Primary,Female,11,Rural,4,2,1020.0,Received,None,No,Primary,None,4,No,1,1,4,1,76,100,88,Low,68.0,,0
+S0095,Secondary,Female,15,Rural,6,5,1500.0,Received,None,No,None,One,3,Yes,4,5,1,3,74,86,90,None,53.0,,0
+S0096,Primary,Female,11,Rural,7,3,1220.0,Received,None,No,None,One,5,Yes,4,4,4,3,83,100,100,None,75.0,,0
+S0097,University,Female,23,Rural,8,3,710.0,Received,Loan,No,None,One,5,Yes,2,4,3,3,67,79,93,None,,3.2,0
+S0098,Primary,Male,7,Rural,4,1,2040.0,Not received,None,No,Primary,None,4,Yes,2,3,1,2,59,90,78,None,43.0,,0
+S0099,University,Female,21,Urban,6,3,2400.0,Received,None,No,None,Both,1,Yes,4,2,3,2,82,98,97,High,,3.87,0
+S0100,Secondary,Male,15,Urban,10,3,1430.0,Received,None,No,None,None,5,Yes,5,5,2,3,42,80,86,None,31.0,,1
+S0101,Primary,Male,7,Rural,8,4,2680.0,Not received,None,No,Primary,One,1,No,5,2,,,31,79,83,Low,22.0,,1
+S0102,Primary,Male,8,Rural,9,2,2030.0,Not received,Scholarship,No,,Both,5,Yes,1,3,4,4,84,96,95,High,70.0,,0
+S0103,University,Female,22,Rural,6,2,1920.0,Received,None,No,Primary,One,4,Yes,5,3,2,2,75,95,89,Low,,3.93,0
+S0104,Primary,Female,10,Urban,6,5,1130.0,Received,None,No,None,None,2,No,3,3,3,3,76,99,100,Low,58.0,,0
+S0105,Secondary,Male,16,Rural,8,6,1920.0,Received,None,No,,One,4,Yes,,4,3,3,53,84,84,Low,44.0,,0
+S0106,University,Female,21,Rural,4,2,1590.0,Received,None,Yes,None,One,5,No,4,3,5,4,58,82,98,High,,3.07,0
+S0107,Primary,Male,9,Rural,9,6,1660.0,Not received,None,Yes,None,One,5,Yes,2,2,4,4,100,100,100,None,77.0,,0
+S0108,Secondary,Male,14,Rural,8,3,2050.0,Not received,None,No,Primary,One,3,No,5,3,2,3,60,96,88,None,50.0,,0
+S0109,Secondary,Male,13,Rural,5,1,1530.0,Received,None,No,None,One,2,Yes,2,3,4,4,59,89,78,None,54.0,,0
+S0110,University,Female,21,Urban,8,4,1560.0,Not received,Scholarship,No,Secondary,One,3,Yes,3,2,3,4,67,87,89,None,,3.4,0
+S0111,Primary,Male,11,Rural,5,2,3180.0,Not received,None,No,None,One,4,Yes,5,3,3,3,64,92,84,None,56.0,,0
+S0112,Primary,Female,11,Urban,3,2,2660.0,Not received,None,No,None,Both,5,No,5,2,5,5,100,100,100,High,100.0,,0
+S0113,University,Female,20,Rural,7,3,1230.0,Received,Loan,Yes,None,None,5,Yes,3,4,5,2,57,85,83,Low,,3.07,0
+S0114,University,Female,22,Rural,7,5,1420.0,Received,Loan,No,Primary,One,2,Yes,4,2,4,5,90,99,100,None,,4.0,0
+S0115,Secondary,Male,17,Rural,10,4,2010.0,Not received,None,No,None,One,2,Yes,3,3,2,3,55,82,99,Low,43.0,,0
+S0116,Secondary,Male,16,Rural,8,5,1260.0,Received,None,Yes,None,One,2,Yes,3,5,4,1,58,90,86,None,45.0,,0
+S0117,Primary,Female,10,Urban,10,4,1830.0,Received,None,No,Primary,Both,4,Yes,4,2,4,4,76,100,89,Low,73.0,,0
+S0118,University,Female,20,Rural,10,3,1720.0,Not received,Loan,No,Primary,Both,1,Yes,1,2,5,3,47,89,86,None,,2.13,0
+S0119,Primary,Male,7,Rural,8,3,2580.0,Not received,None,No,Primary,One,2,Yes,4,1,5,5,69,86,94,Low,64.0,,0
+S0120,University,Female,19,Rural,12,5,1400.0,Received,Loan,No,Secondary,One,4,No,2,4,3,3,59,82,88,None,,2.86,0
+S0121,University,Female,22,Rural,4,2,1400.0,Received,Loan,No,Primary,None,2,Yes,4,1,1,2,35,83,71,Low,,1.67,1
+S0122,University,Female,19,Rural,8,3,2290.0,Not received,Loan,No,,Both,3,Yes,3,4,5,4,67,88,85,High,,3.33,0
+S0123,Secondary,Female,15,Rural,6,2,1610.0,Not received,None,Yes,Tertiary,Both,2,No,3,2,3,3,57,94,95,Low,43.0,,0
+S0124,Primary,Female,11,Urban,6,3,2810.0,Received,None,No,Primary,None,3,No,5,2,3,5,44,87,89,High,38.0,,1
+S0125,Secondary,Male,14,Urban,10,6,1260.0,Received,None,Yes,Primary,None,2,No,5,2,3,2,49,81,82,None,30.0,,1
+S0126,Secondary,Female,17,Rural,4,3,1980.0,Received,None,No,Primary,One,1,Yes,4,4,2,3,42,89,84,Low,45.0,,0
+S0127,Secondary,Female,14,Urban,4,2,3500.0,Not received,None,No,Secondary,Both,3,Yes,5,1,4,,84,99,91,Low,75.0,,0
+S0128,Secondary,Male,17,Rural,4,2,2180.0,Not received,None,No,None,Both,5,Yes,2,3,5,3,52,85,84,Low,63.0,,0
+S0129,University,Male,22,Urban,6,2,1410.0,Received,None,No,Primary,One,3,Yes,5,5,3,5,62,97,92,None,,3.0,0
+S0130,Secondary,Male,17,Urban,9,2,1780.0,Received,None,No,Primary,One,5,No,4,2,5,3,59,100,97,High,78.0,,0
+S0131,Secondary,Male,17,Rural,7,2,,Not received,None,No,Secondary,One,4,No,3,3,4,3,43,84,81,High,34.0,,1
+S0132,University,Male,22,Urban,5,2,3460.0,Not received,Scholarship,No,Primary,Both,2,Yes,5,1,3,2,84,100,95,Low,,4.0,0
+S0133,Secondary,Female,16,Urban,7,5,1740.0,Received,None,Yes,None,One,3,Yes,3,2,5,1,55,95,80,Low,49.0,,0
+S0134,University,Female,22,Urban,5,1,1870.0,Not received,Scholarship,No,Secondary,None,4,Yes,4,4,3,2,68,91,83,High,,2.53,0
+S0135,Primary,Male,10,Rural,5,3,2050.0,Received,None,No,None,One,3,No,1,2,5,1,70,94,100,Low,64.0,,0
+S0136,Secondary,Male,14,Urban,10,8,1690.0,Received,None,Yes,Primary,Both,5,Yes,4,3,4,4,85,100,96,None,80.0,,0
+S0137,Secondary,Female,14,Rural,12,6,1260.0,Received,Scholarship,No,Primary,Both,3,Yes,,4,3,2,40,87,84,None,34.0,,1
+S0138,University,Female,20,Rural,5,1,1660.0,Received,Loan,No,Tertiary,One,3,Yes,5,2,3,3,71,91,96,None,,3.4,0
+S0139,Primary,Male,8,Urban,7,6,2050.0,Not received,None,No,Primary,One,2,Yes,3,2,3,2,57,93,92,None,39.0,,1
+S0140,Primary,Male,9,Urban,7,3,2180.0,Not received,None,No,None,One,4,No,3,1,4,5,67,90,97,High,59.0,,0
+S0141,University,Male,21,Urban,6,3,1260.0,Received,None,Yes,None,Both,4,Yes,4,5,3,4,65,85,100,Low,,2.8,0
+S0142,University,Male,22,Urban,5,1,2360.0,Not received,None,No,Primary,Both,4,Yes,4,,3,,62,92,81,None,,3.47,0
+S0143,University,Male,21,Rural,6,2,1390.0,Received,Loan,No,Primary,Both,3,No,,4,2,,53,76,79,None,,1.73,1
+S0144,University,Female,22,Rural,5,1,2210.0,Not received,Loan,No,Primary,None,2,No,1,3,3,3,36,75,76,High,,0.4,1
+S0145,Primary,Male,8,Rural,10,3,1460.0,Received,None,No,Primary,One,4,No,2,3,3,3,54,97,95,None,39.0,,1
+S0146,Primary,Female,10,Urban,6,4,1970.0,Received,None,No,Primary,One,5,Yes,2,3,5,2,78,94,95,High,57.0,,0
+S0147,Primary,Female,7,Rural,9,3,1240.0,Received,Scholarship,No,Primary,Both,3,Yes,1,,3,3,86,100,90,Low,75.0,,0
+S0148,Secondary,Male,15,Rural,9,6,1340.0,Received,None,No,Primary,None,,No,3,5,3,5,32,78,92,Low,14.0,,1
+S0149,Secondary,Female,14,Urban,5,0,1700.0,Received,Scholarship,No,Primary,Both,4,Yes,5,,1,4,57,75,88,Low,40.0,,0
+S0150,Secondary,Female,15,Urban,8,2,1440.0,Received,None,No,Primary,One,3,No,3,2,,1,46,80,87,Low,33.0,,1
+S0151,Secondary,Female,14,Urban,10,5,1780.0,Received,None,No,Secondary,None,1,No,2,3,4,4,46,87,79,High,42.0,,0
+S0152,Primary,Male,7,Urban,6,2,2230.0,Not received,None,No,Primary,Both,5,No,3,1,4,2,72,86,94,High,64.0,,0
+S0153,Secondary,Female,17,Urban,6,2,1030.0,Received,None,No,Primary,Both,3,No,3,3,5,,48,82,80,Low,35.0,,1
+S0154,University,Female,21,Rural,5,1,3060.0,Received,Scholarship,Yes,Secondary,Both,5,Yes,3,3,3,2,80,91,89,None,,3.33,0
+S0155,Primary,Male,10,Rural,9,5,1820.0,Received,Scholarship,No,Primary,One,4,No,3,2,5,3,75,98,100,Low,68.0,,0
+S0156,University,Male,19,Rural,5,4,1210.0,Received,Loan,Yes,Primary,,4,Yes,2,4,3,4,66,87,90,None,,2.67,0
+S0157,Secondary,Female,13,Rural,6,1,2190.0,Received,None,No,Primary,One,4,Yes,4,2,5,3,61,88,85,,53.0,,0
+S0158,Secondary,Male,13,Urban,7,4,3160.0,Not received,None,No,None,Both,2,Yes,3,1,2,4,54,95,85,High,50.0,,0
+S0159,Primary,Male,12,Urban,8,4,1380.0,Received,Scholarship,No,None,None,3,No,3,5,4,2,52,85,79,Low,29.0,,1
+S0160,University,Female,21,Urban,5,2,2440.0,Not received,Loan,Yes,None,Both,3,Yes,5,3,3,3,61,89,87,None,,2.4,0
+S0161,Secondary,Male,15,Urban,5,1,2470.0,Not received,None,Yes,Secondary,One,3,Yes,5,4,2,3,53,99,84,Low,43.0,,0
+S0162,Secondary,Male,13,Rural,6,4,1120.0,Received,Scholarship,No,Primary,None,2,No,2,1,2,2,58,96,87,None,42.0,,0
+S0163,Primary,Male,7,Urban,7,3,2840.0,Received,None,No,Secondary,Both,3,No,4,4,3,2,68,90,92,High,51.0,,0
+S0164,University,Female,22,Rural,3,1,2520.0,Not received,Loan,Yes,Secondary,One,4,Yes,2,5,5,5,59,90,92,Low,,2.2,0
+S0165,Primary,Female,9,Rural,3,1,2120.0,Not received,None,No,Primary,Both,4,Yes,5,1,5,3,68,100,96,None,76.0,,0
+S0166,Secondary,Female,16,Rural,6,1,1360.0,Received,None,No,,,2,Yes,3,4,4,2,65,91,85,None,49.0,,0
+S0167,Primary,Female,11,Rural,3,1,3500.0,Not received,None,No,Secondary,Both,4,Yes,3,4,5,4,80,100,94,High,74.0,,0
+S0168,Secondary,Female,14,Rural,6,2,1310.0,Received,Scholarship,No,Primary,One,3,Yes,3,3,3,1,66,100,97,Low,61.0,,0
+S0169,University,Female,24,Urban,5,1,1860.0,Received,None,No,Secondary,Both,3,Yes,4,2,2,3,39,69,82,None,,0.67,1
+S0170,Secondary,Female,14,Rural,8,2,1860.0,Not received,None,No,Primary,One,3,Yes,2,5,2,3,52,86,82,Low,29.0,,1
+S0171,University,Female,19,Rural,5,2,1260.0,Received,Scholarship,Yes,None,One,,Yes,4,4,3,2,57,87,91,None,,2.13,0
+S0172,Primary,Female,7,Rural,5,1,2220.0,Received,None,No,Tertiary,One,2,Yes,2,2,2,1,59,98,96,None,39.0,,1
+S0173,Primary,Female,8,Urban,7,2,2310.0,Received,Scholarship,No,None,Both,4,Yes,5,5,2,4,48,84,88,None,42.0,,0
+S0174,Secondary,Male,17,Rural,4,2,1760.0,Received,Scholarship,No,Primary,Both,2,No,3,4,3,4,47,89,77,Low,49.0,,0
+S0175,Primary,Male,8,Urban,6,2,2460.0,Not received,None,No,Primary,None,3,No,2,2,4,4,59,84,89,High,40.0,,0
+S0176,University,Female,21,Urban,5,3,2270.0,Received,None,No,Secondary,Both,2,Yes,4,4,2,5,72,88,89,Low,,2.87,0
+S0177,University,Male,20,Urban,6,3,2990.0,Received,Loan,No,Secondary,Both,4,Yes,2,4,4,3,65,82,93,Low,,2.94,0
+S0178,University,Female,21,Rural,4,2,2380.0,Not received,Loan,No,Primary,Both,2,No,4,4,3,4,55,86,97,None,,2.27,0
+S0179,University,Female,21,Rural,5,1,1840.0,Not received,Scholarship,No,None,One,5,Yes,4,4,1,3,59,82,82,None,,2.2,0
+S0180,University,Male,19,Rural,4,2,2590.0,Not received,Scholarship,No,Primary,One,2,Yes,5,4,2,2,64,83,90,Low,,1.93,1
+S0181,Primary,Male,11,Urban,4,1,1820.0,Not received,None,No,Primary,One,5,Yes,4,4,5,3,66,100,86,Low,50.0,,0
+S0182,Secondary,Male,13,Urban,10,4,1320.0,Not received,None,No,None,One,2,Yes,3,3,5,3,44,89,87,High,51.0,,0
+S0183,University,Female,22,Rural,6,2,2560.0,Not received,Scholarship,No,Tertiary,One,5,Yes,4,2,4,,100,100,100,None,,4.0,0
+S0184,University,Female,25,Rural,6,3,1850.0,Received,Loan,No,None,Both,3,Yes,3,3,4,2,48,87,72,None,,1.73,1
+S0185,Primary,Female,12,Urban,5,1,1230.0,Not received,Scholarship,No,Primary,None,3,No,4,2,4,4,63,92,87,Low,52.0,,0
+S0186,Secondary,Male,14,Rural,5,1,1860.0,Received,Scholarship,Yes,Primary,None,5,Yes,4,4,3,3,57,91,83,None,43.0,,0
+S0187,Primary,Male,10,Rural,5,0,,Not received,None,No,Secondary,One,4,Yes,4,1,5,1,85,95,94,Low,75.0,,0
+S0188,University,Male,20,Rural,8,3,970.0,Received,Loan,No,Secondary,None,1,Yes,3,2,4,4,45,86,84,Low,,2.4,0
+S0189,Primary,Female,7,Rural,9,4,2910.0,Not received,Scholarship,No,None,None,3,Yes,3,1,5,,66,91,97,None,71.0,,0
+S0190,Primary,Female,10,Rural,8,4,890.0,Received,Scholarship,No,Secondary,One,4,No,2,3,5,2,51,95,83,None,33.0,,1
+S0191,Primary,Female,11,Urban,12,6,2800.0,Not received,Scholarship,No,Secondary,Both,4,No,5,3,3,2,57,95,94,None,56.0,,0
+S0192,Primary,Male,12,Rural,7,1,,Received,None,No,Primary,One,5,Yes,4,1,3,4,62,96,91,High,64.0,,0
+S0193,Secondary,Female,15,Rural,8,6,1380.0,Received,None,No,None,None,3,No,3,1,5,4,61,91,96,Low,61.0,,0
+S0194,Secondary,Female,13,Rural,6,3,1410.0,Received,None,No,Primary,None,3,No,4,2,4,5,68,93,91,High,65.0,,0
+S0195,Primary,Female,8,Rural,8,4,1210.0,Not received,None,No,Primary,One,2,Yes,2,2,1,3,55,92,82,Low,37.0,,1
+S0196,University,Female,19,Rural,7,4,1930.0,Received,None,No,Secondary,Both,4,Yes,2,2,4,1,59,85,88,High,,2.8,0
+S0197,Secondary,Male,13,Rural,4,1,2760.0,Not received,None,No,Secondary,Both,3,Yes,4,2,,4,59,90,75,None,56.0,,0
+S0198,Primary,Male,8,Rural,8,1,2100.0,Not received,None,No,None,Both,4,Yes,3,1,5,3,77,89,91,High,61.0,,0
+S0199,Primary,Male,8,Rural,4,2,2880.0,Not received,None,No,Secondary,One,5,Yes,3,1,5,4,62,95,83,Low,54.0,,0
+S0200,Secondary,Male,15,Rural,4,2,1600.0,Received,None,No,None,One,3,No,3,4,2,1,63,76,96,None,32.0,,1
+S0201,Primary,Male,10,Rural,4,3,1660.0,Received,None,Yes,None,Both,5,No,4,2,5,5,48,88,86,Low,46.0,,0
+S0202,Secondary,Male,17,Rural,6,1,1560.0,Not received,None,Yes,None,One,1,Yes,4,,1,2,56,97,80,Low,41.0,,0
+S0203,Secondary,Male,17,Rural,6,3,2000.0,Received,Scholarship,Yes,Secondary,Both,1,Yes,2,4,2,3,67,95,98,None,59.0,,0
+S0204,Secondary,Female,14,Urban,7,4,2080.0,Not received,Scholarship,No,Secondary,One,5,No,4,4,3,3,32,90,84,High,39.0,,1
+S0205,University,Male,21,Urban,5,1,2110.0,Received,None,No,,One,2,Yes,3,1,4,3,59,87,82,Low,,3.13,0
+S0206,University,Female,23,Rural,6,3,1560.0,Received,Loan,No,Tertiary,One,2,No,3,3,3,3,65,85,90,Low,,3.0,0
+S0207,Secondary,Female,16,Rural,2,0,2500.0,Received,None,No,Primary,Both,5,Yes,4,1,,4,60,97,90,Low,60.0,,0
+S0208,University,Female,21,Rural,6,2,1340.0,Not received,Loan,No,Primary,None,1,Yes,4,3,2,5,54,84,80,Low,,2.73,0
+S0209,University,Female,21,Urban,6,2,2200.0,Not received,Loan,Yes,None,Both,1,Yes,5,3,5,2,52,79,71,High,,2.8,0
+S0210,Primary,Male,11,Rural,6,4,2000.0,Not received,Scholarship,No,None,One,3,No,5,2,3,3,65,96,90,Low,51.0,,0
+S0211,University,Female,20,Rural,7,1,1570.0,Received,None,No,Primary,One,1,Yes,4,3,4,4,77,92,81,None,,3.13,0
+S0212,University,Female,21,Urban,6,4,2230.0,Received,Loan,Yes,Secondary,Both,5,Yes,3,4,5,5,48,81,90,High,,3.33,0
+S0213,Primary,Male,12,Rural,6,1,2760.0,Received,Scholarship,Yes,Secondary,One,5,No,2,3,3,5,74,94,98,High,64.0,,0
+S0214,Primary,Male,7,Rural,7,3,1470.0,Received,Scholarship,No,Primary,One,2,Yes,4,2,3,1,84,100,93,Low,77.0,,0
+S0215,University,Male,22,Rural,10,5,1080.0,Received,Loan,Yes,None,One,3,No,3,4,3,2,31,72,74,None,,0.0,1
+S0216,Secondary,Female,13,Urban,9,4,1780.0,Received,Scholarship,No,Primary,One,5,No,4,5,4,4,62,95,92,None,61.0,,0
+S0217,Primary,Male,7,Rural,8,3,1220.0,Received,Scholarship,No,None,One,,No,5,3,5,,69,90,92,High,62.0,,0
+S0218,Primary,Male,7,Rural,10,3,2140.0,Received,None,No,Tertiary,None,5,Yes,4,3,3,4,76,92,94,Low,74.0,,0
+S0219,Secondary,Male,15,Rural,3,2,2030.0,Not received,None,No,None,One,4,No,5,1,5,1,57,79,87,High,58.0,,0
+S0220,Primary,Male,9,Rural,4,1,1570.0,Received,None,No,None,One,4,Yes,2,2,1,3,42,87,85,,35.0,,1
+S0221,Secondary,Male,16,Rural,5,4,1910.0,Not received,None,Yes,Secondary,Both,2,Yes,5,3,5,5,83,90,95,High,77.0,,0
+S0222,University,Female,22,Urban,4,2,2670.0,Not received,Loan,No,Primary,Both,5,Yes,4,4,5,3,72,92,99,High,,3.53,0
+S0223,Secondary,Female,13,Rural,7,5,980.0,Received,None,No,None,One,2,No,4,2,3,3,42,87,89,None,36.0,,1
+S0224,University,Female,22,Rural,6,5,2990.0,Not received,None,No,Tertiary,,4,Yes,3,2,4,4,67,94,93,Low,,3.53,0
+S0225,Primary,Male,10,Rural,4,2,1730.0,Received,None,No,Primary,One,2,No,3,2,4,5,56,100,83,High,50.0,,0
+S0226,Secondary,Female,17,Rural,4,1,2380.0,Not received,None,No,None,None,3,Yes,3,1,3,1,57,89,86,Low,39.0,,1
+S0227,University,Female,21,Rural,9,5,1930.0,Received,Scholarship,No,Primary,One,4,Yes,5,5,3,5,82,91,100,None,,3.87,0
+S0228,University,Male,19,Rural,5,2,1510.0,Received,Loan,No,Primary,One,5,Yes,4,4,1,2,76,87,100,None,,2.6,0
+S0229,Secondary,Female,15,Urban,11,6,1690.0,Received,None,Yes,Primary,None,5,Yes,4,,5,3,82,100,95,High,74.0,,0
+S0230,Primary,Male,8,Rural,7,3,2170.0,Not received,None,No,Secondary,Both,5,No,,1,3,2,74,100,97,None,57.0,,0
+S0231,Primary,Male,9,Urban,8,2,1510.0,Received,None,No,None,Both,3,Yes,3,1,4,3,79,95,90,High,42.0,,0
+S0232,University,Female,22,Urban,6,3,3140.0,Not received,Scholarship,No,Secondary,Both,1,Yes,5,2,3,2,56,78,89,Low,,3.27,0
+S0233,University,Female,25,Rural,7,4,3040.0,Not received,Scholarship,No,None,Both,2,Yes,5,3,3,2,66,93,84,Low,,3.07,0
+S0234,Secondary,Male,15,Rural,8,4,1750.0,Received,None,Yes,Primary,One,4,Yes,2,5,3,2,51,88,90,None,31.0,,1
+S0235,University,Female,22,Urban,5,3,2110.0,Not received,Scholarship,Yes,Primary,,2,No,2,,3,3,27,84,72,None,,0.0,1
+S0236,Primary,Female,12,Rural,7,5,1610.0,Received,None,No,None,None,4,No,2,2,3,3,57,88,92,None,53.0,,0
+S0237,Primary,Female,10,Rural,6,2,2270.0,Received,None,No,Secondary,One,4,Yes,5,3,3,4,54,94,89,Low,54.0,,0
+S0238,Secondary,Male,17,Urban,6,4,2450.0,Received,None,No,Secondary,Both,1,Yes,5,4,2,3,27,81,77,High,28.0,,1
+S0239,University,Male,24,Rural,6,2,1230.0,Not received,Loan,Yes,,Both,3,No,2,3,3,2,46,76,86,None,,1.67,1
+S0240,Secondary,Female,16,Rural,8,3,,Received,Scholarship,No,,One,3,No,1,2,3,3,64,85,97,None,37.0,,1
+S0241,University,Female,21,Rural,12,5,2040.0,Not received,Scholarship,No,Primary,One,1,Yes,4,2,3,2,66,100,87,Low,,3.73,0
+S0242,University,Male,21,Rural,12,4,1490.0,Received,Loan,No,Secondary,Both,3,Yes,2,3,1,1,48,88,83,None,,1.67,1
+S0243,University,Female,21,Urban,8,2,2180.0,Not received,Loan,Yes,Primary,Both,1,Yes,3,1,4,3,67,85,95,Low,,3.0,0
+S0244,University,Female,21,Rural,5,2,1140.0,Received,None,No,None,None,3,Yes,4,2,2,,52,97,72,None,,1.67,1
+S0245,Secondary,Male,15,Rural,4,1,1720.0,Received,None,No,None,One,2,No,1,4,2,2,56,90,78,None,50.0,,0
+S0246,University,Male,22,Rural,5,1,1360.0,Not received,None,No,Secondary,One,1,Yes,4,,1,3,30,80,73,None,,1.53,1
+S0247,University,Female,20,Rural,5,3,1870.0,Not received,Loan,No,Primary,Both,1,Yes,5,1,3,2,83,98,88,High,,3.67,0
+S0248,Secondary,Female,16,Rural,6,1,1010.0,Received,Scholarship,Yes,None,Both,4,No,2,4,,5,67,92,86,None,50.0,,0
+S0249,University,Female,20,Urban,6,2,1750.0,Received,None,Yes,Primary,None,4,Yes,4,,3,3,65,89,85,None,,2.67,0
+S0250,Primary,Male,9,Urban,6,4,1260.0,Not received,None,No,Secondary,None,,No,3,3,3,3,25,84,71,Low,15.0,,1
+S0251,Primary,Female,11,Rural,7,4,1290.0,Received,Scholarship,No,Tertiary,One,5,No,5,1,5,3,56,86,86,High,58.0,,0
+S0252,Secondary,Female,17,Urban,11,7,1420.0,Received,None,No,None,Both,3,Yes,2,3,4,4,64,92,92,Low,69.0,,0
+S0253,University,Female,19,Urban,3,2,3500.0,Received,Loan,No,Tertiary,,3,Yes,2,3,4,3,61,78,100,Low,,3.0,0
+S0254,Secondary,Female,14,Urban,8,6,1990.0,Received,None,No,None,None,2,Yes,4,3,2,3,59,88,86,High,45.0,,0
+S0255,Primary,Male,11,Rural,2,1,1610.0,Not received,None,No,Primary,One,4,Yes,1,3,2,3,72,100,100,Low,58.0,,0
+S0256,Secondary,Female,13,Urban,6,2,1450.0,Received,None,No,None,One,2,No,5,3,2,3,35,93,83,Low,33.0,,1
+S0257,University,Female,22,Rural,5,1,2410.0,Not received,Scholarship,No,Primary,Both,2,Yes,3,5,2,3,68,87,89,None,,2.73,0
+S0258,Primary,Female,11,Rural,8,3,2260.0,Not received,None,No,None,One,3,No,1,2,3,3,53,87,89,Low,31.0,,1
+S0259,Secondary,Male,13,Rural,8,5,,Received,Scholarship,No,None,None,1,No,3,2,1,3,30,80,84,None,26.0,,1
+S0260,Primary,Male,11,Urban,8,2,3500.0,Not received,None,No,Secondary,Both,2,No,5,4,4,4,45,88,90,Low,47.0,,0
+S0261,University,Female,20,Urban,8,3,2520.0,Received,Scholarship,No,Secondary,Both,4,Yes,2,2,5,2,69,91,100,Low,,3.73,0
+S0262,Primary,Female,9,Rural,6,2,2150.0,Received,None,No,Primary,One,4,Yes,4,2,2,1,57,88,71,None,48.0,,0
+S0263,Secondary,Female,15,Rural,6,2,3240.0,Received,None,No,Secondary,Both,3,Yes,5,2,5,5,76,88,98,Low,81.0,,0
+S0264,University,Female,21,Rural,5,2,1530.0,Received,Loan,No,Secondary,None,3,Yes,2,,4,5,56,87,87,High,,3.67,0
+S0265,Secondary,Male,13,Rural,4,2,2540.0,Not received,None,No,Primary,One,4,Yes,3,4,,3,52,88,75,None,48.0,,0
+S0266,University,Female,19,Urban,8,5,1840.0,Not received,Loan,No,Tertiary,One,1,Yes,4,5,4,3,39,81,94,None,,0.93,1
+S0267,Primary,Male,8,Rural,5,4,1410.0,Received,None,No,Secondary,,5,No,5,4,1,3,55,96,98,None,49.0,,0
+S0268,Primary,Male,10,Rural,6,2,1510.0,Received,Scholarship,No,Secondary,None,4,Yes,4,4,4,3,69,92,93,Low,58.0,,0
+S0269,Primary,Male,9,Rural,9,6,2140.0,Received,None,No,Primary,Both,3,No,4,2,4,5,59,98,94,Low,61.0,,0
+S0270,Secondary,Female,15,Rural,3,0,2050.0,Not received,None,No,Secondary,One,4,Yes,4,3,4,4,57,82,88,High,65.0,,0
+S0271,University,Male,22,Rural,4,1,3190.0,Not received,Scholarship,No,Secondary,Both,3,Yes,5,3,4,4,74,85,98,High,,2.93,0
+S0272,Primary,Male,10,Rural,6,4,1730.0,Received,None,No,None,,2,No,1,1,5,3,59,92,95,Low,42.0,,0
+S0273,University,Male,22,Rural,9,6,1730.0,Not received,Loan,Yes,None,One,4,Yes,2,2,,3,76,100,100,Low,,4.0,0
+S0274,Secondary,Female,17,Rural,8,4,1170.0,Received,None,No,Secondary,,5,No,2,3,5,2,31,79,85,None,19.0,,1
+S0275,Primary,Female,8,Urban,8,5,1450.0,Received,None,No,None,None,4,No,5,4,3,2,67,88,84,High,43.0,,0
+S0276,Primary,Female,12,Rural,5,3,2110.0,Received,None,No,Secondary,One,4,No,3,3,4,4,70,95,95,Low,52.0,,0
+S0277,University,Female,22,Urban,8,2,1530.0,Not received,Loan,No,None,One,2,Yes,4,4,1,2,55,87,79,Low,,2.73,0
+S0278,University,Female,20,Urban,7,3,1320.0,Received,None,No,Primary,One,4,No,4,2,4,5,64,92,85,None,,2.93,0
+S0279,Secondary,Male,16,Urban,7,5,1630.0,Received,None,No,Primary,Both,4,No,2,5,1,1,52,84,78,Low,24.0,,1
+S0280,Secondary,Male,15,Rural,6,3,2780.0,Received,None,No,Primary,One,4,No,4,3,4,4,50,92,82,Low,43.0,,0
+S0281,Secondary,Female,17,Urban,6,2,,Not received,None,No,Secondary,Both,4,Yes,4,1,3,4,74,100,96,High,81.0,,0
+S0282,Secondary,Female,15,Urban,8,6,850.0,Received,None,No,None,None,2,Yes,3,4,3,2,58,86,97,Low,36.0,,1
+S0283,Primary,Male,8,Rural,9,2,1570.0,Received,None,No,Primary,Both,2,Yes,4,2,3,3,68,89,91,None,60.0,,0
+S0284,University,Female,19,Rural,5,3,2000.0,Not received,Loan,No,None,Both,1,No,2,1,4,5,58,89,87,None,,3.07,0
+S0285,University,Male,20,Urban,5,4,2560.0,Not received,None,No,Primary,None,3,No,2,2,4,3,91,97,96,High,,4.0,0
+S0286,University,Female,19,Rural,7,4,1770.0,Not received,Loan,Yes,Secondary,One,1,Yes,1,5,2,3,28,74,83,None,,0.0,1
+S0287,University,Male,22,Rural,4,2,2420.0,Received,None,Yes,None,One,5,Yes,4,1,5,4,83,90,86,High,,4.0,0
+S0288,Secondary,Female,13,Urban,7,4,1270.0,Received,Scholarship,No,Secondary,None,4,No,2,2,3,5,24,72,69,Low,22.0,,1
+S0289,Secondary,Female,17,Rural,7,3,2810.0,Received,None,No,Primary,One,1,Yes,4,4,1,2,58,95,77,None,41.0,,0
+S0290,Secondary,Male,14,Rural,11,4,950.0,Received,None,Yes,None,None,1,Yes,3,4,1,3,26,66,76,None,2.0,,1
+S0291,Secondary,Female,17,Rural,9,7,1830.0,Received,Scholarship,No,Tertiary,Both,4,Yes,4,3,4,4,73,96,100,Low,75.0,,0
+S0292,Secondary,Female,15,Rural,4,2,1190.0,Received,Scholarship,No,Secondary,One,4,Yes,4,3,3,4,55,86,89,None,49.0,,0
+S0293,University,Male,19,Rural,4,2,1290.0,Received,Scholarship,No,Secondary,Both,2,Yes,3,2,4,3,56,92,78,High,,2.93,0
+S0294,University,Male,19,Rural,5,2,1150.0,Received,Scholarship,No,Primary,None,3,No,2,4,4,5,51,92,76,None,,2.73,0
+S0295,University,Male,21,Rural,7,5,1040.0,Received,Loan,No,None,One,1,No,3,3,1,4,51,79,71,None,,1.87,1
+S0296,Secondary,Male,14,Urban,10,7,1320.0,Received,None,No,None,None,3,Yes,5,5,1,1,48,99,95,None,45.0,,0
+S0297,Secondary,Female,17,Rural,10,6,1350.0,Received,None,No,Primary,Both,4,No,2,3,5,4,63,85,96,High,37.0,,1
+S0298,University,Female,19,Rural,4,1,2020.0,Not received,None,No,Secondary,Both,3,Yes,3,5,1,3,43,88,88,None,,1.93,1
+S0299,Primary,Male,11,Rural,5,1,2730.0,Not received,None,No,,Both,4,Yes,4,2,,4,74,92,97,Low,74.0,,0
+S0300,Secondary,Female,17,Urban,11,7,1170.0,Received,None,No,Secondary,None,4,Yes,2,3,4,2,58,93,94,Low,39.0,,1
+S0301,Primary,Female,11,Urban,4,3,1700.0,Received,None,No,Primary,Both,4,Yes,3,2,5,4,63,96,82,,62.0,,0
+S0302,University,Female,22,Rural,5,1,2220.0,Received,Scholarship,No,Primary,Both,4,Yes,5,3,4,3,72,94,77,None,,3.73,0
+S0303,University,Male,19,Rural,4,2,1950.0,Received,Scholarship,No,None,One,,No,5,1,4,3,65,96,95,None,,3.93,0
+S0304,University,Male,19,Urban,7,3,1960.0,Received,Loan,No,Secondary,None,2,Yes,5,2,4,4,70,89,92,Low,,3.6,0
+S0305,Secondary,Female,14,Rural,6,3,1570.0,Received,Scholarship,No,Primary,One,2,No,1,4,1,,46,90,89,None,33.0,,1
+S0306,Primary,Female,11,Urban,4,1,2140.0,Received,None,No,Primary,Both,4,Yes,5,4,3,4,84,100,100,High,70.0,,0
+S0307,Primary,Male,11,Urban,7,4,1550.0,Received,None,No,None,One,1,No,4,3,1,4,53,94,87,Low,30.0,,1
+S0308,Secondary,Male,16,Urban,7,5,1820.0,Not received,Scholarship,No,Primary,Both,2,Yes,5,1,3,4,66,82,100,Low,54.0,,0
+S0309,University,Male,20,Rural,6,2,2460.0,Not received,Loan,Yes,Secondary,One,2,Yes,1,3,2,3,60,85,81,None,,2.73,0
+S0310,Primary,Female,12,Urban,4,1,2570.0,Not received,None,No,Primary,One,4,Yes,5,4,3,2,62,90,85,Low,58.0,,0
+S0311,Primary,Male,9,Rural,4,1,3190.0,Not received,None,No,Secondary,Both,2,Yes,5,1,4,3,85,98,100,High,74.0,,0
+S0312,Primary,Male,10,Rural,3,1,2180.0,Received,Scholarship,No,None,One,5,Yes,3,3,4,4,68,97,84,Low,64.0,,0
+S0313,University,Female,19,Urban,7,5,1970.0,Received,Scholarship,No,Secondary,Both,5,Yes,5,5,3,2,72,82,90,High,,3.07,0
+S0314,Secondary,Male,14,Urban,3,0,2900.0,Not received,None,No,,None,2,No,5,4,,3,48,82,90,None,44.0,,0
+S0315,Primary,Male,12,Rural,4,0,2870.0,Not received,None,No,Secondary,Both,,No,5,1,4,,66,92,91,None,79.0,,0
+S0316,Primary,Female,8,Urban,8,3,1510.0,Received,None,No,Primary,One,4,Yes,5,3,2,3,48,82,86,Low,34.0,,1
+S0317,Secondary,Male,13,Urban,4,2,3380.0,Received,None,No,None,Both,5,Yes,4,2,5,4,61,83,95,None,75.0,,0
+S0318,University,Male,21,Urban,7,4,2980.0,Not received,Loan,Yes,Tertiary,One,1,Yes,4,3,1,3,63,81,92,None,,2.33,0
+S0319,University,Female,22,Urban,2,1,1640.0,Received,Loan,No,Secondary,Both,4,Yes,5,2,3,4,75,90,89,None,,3.87,0
+S0320,Primary,Male,11,Rural,7,5,1760.0,Received,Scholarship,No,None,One,5,No,4,2,4,5,72,93,95,Low,53.0,,0
+S0321,Secondary,Male,16,Rural,4,0,1860.0,Not received,None,No,Primary,,3,Yes,2,2,5,5,58,86,77,Low,43.0,,0
+S0322,Primary,Female,11,Urban,3,1,3500.0,Not received,Scholarship,No,Primary,Both,4,Yes,3,1,4,5,87,97,93,Low,70.0,,0
+S0323,Secondary,Female,14,Urban,7,4,2220.0,Not received,None,No,Secondary,Both,3,Yes,4,1,5,3,60,86,73,None,56.0,,0
+S0324,Primary,Female,10,Rural,8,5,2170.0,Not received,None,No,Primary,Both,4,No,2,1,4,3,80,100,95,Low,67.0,,0
+S0325,University,Female,21,Urban,3,0,2760.0,Not received,Scholarship,No,Primary,None,2,Yes,3,4,2,3,54,74,90,Low,,2.27,0
+S0326,University,Female,22,Urban,7,2,1900.0,Received,None,Yes,Primary,Both,2,Yes,4,5,5,5,54,87,79,Low,,1.8,1
+S0327,University,Female,19,Urban,6,2,1520.0,Received,None,No,Primary,None,3,No,4,4,2,5,47,78,76,None,,1.8,1
+S0328,University,Female,21,Rural,6,3,1360.0,Received,Scholarship,Yes,None,One,2,Yes,3,3,3,3,58,91,82,,,2.93,0
+S0329,Primary,Female,9,Rural,6,3,1570.0,Received,Scholarship,No,None,One,3,No,3,3,3,3,59,87,88,Low,48.0,,0
+S0330,University,Female,21,Urban,7,3,2630.0,Received,Scholarship,Yes,None,One,,Yes,4,4,2,5,51,73,80,None,,3.2,0
+S0331,Secondary,Female,13,Rural,2,1,2270.0,Not received,None,No,Primary,Both,2,Yes,3,1,2,3,47,83,90,None,47.0,,0
+S0332,University,Female,20,Rural,12,7,1960.0,Not received,None,Yes,None,Both,2,Yes,4,3,5,3,59,93,85,Low,,3.47,0
+S0333,Primary,Male,9,Rural,8,4,1970.0,Received,None,No,Primary,One,2,No,2,3,4,4,63,96,100,None,54.0,,0
+S0334,Primary,Female,9,Rural,9,7,1520.0,Received,None,No,None,,,No,4,1,2,3,47,96,77,Low,39.0,,1
+S0335,Primary,Female,12,Rural,6,4,2560.0,Received,None,No,Secondary,None,5,Yes,4,1,5,2,84,100,89,High,79.0,,0
+S0336,Primary,Female,11,Rural,6,1,1300.0,Received,None,No,Primary,None,5,No,1,1,4,3,52,88,92,None,44.0,,0
+S0337,University,Male,22,Rural,5,2,3310.0,Not received,Scholarship,No,Tertiary,Both,3,No,5,3,3,2,37,73,71,Low,,2.53,0
+S0338,University,Male,23,Urban,5,2,3130.0,Received,None,No,Primary,Both,2,Yes,4,4,1,2,69,97,100,None,,2.8,0
+S0339,University,Female,20,Rural,6,4,1470.0,Received,None,Yes,None,None,3,Yes,4,5,2,4,53,94,95,None,,2.2,0
+S0340,Secondary,Male,14,Rural,8,4,2290.0,Received,None,No,Secondary,One,2,No,4,2,1,,40,77,84,None,21.0,,1
+S0341,Secondary,Female,14,Rural,5,3,1820.0,Received,None,No,Primary,Both,4,No,5,4,4,4,77,81,98,High,50.0,,0
+S0342,University,Female,19,Urban,6,3,1600.0,Not received,Scholarship,Yes,Secondary,One,3,Yes,3,5,3,3,46,79,89,Low,,0.4,1
+S0343,University,Female,20,Rural,12,7,1570.0,Received,None,Yes,Secondary,Both,5,Yes,2,3,3,4,52,81,68,High,,2.2,0
+S0344,Secondary,Male,16,Rural,5,2,2700.0,Received,Scholarship,No,Secondary,One,3,Yes,5,2,2,5,64,89,90,Low,63.0,,0
+S0345,Primary,Male,9,Rural,7,4,1730.0,Received,None,No,Primary,None,2,Yes,4,3,2,4,60,90,83,Low,36.0,,1
+S0346,University,Female,20,Rural,7,5,2090.0,Received,Scholarship,Yes,Tertiary,Both,3,Yes,4,2,3,,43,79,82,Low,,1.47,1
+S0347,Secondary,Female,15,Rural,9,4,2030.0,Not received,Scholarship,No,Primary,None,4,No,3,4,3,3,48,92,84,Low,40.0,,0
+S0348,Primary,Female,10,Urban,8,3,1930.0,Received,None,No,None,None,3,Yes,5,5,4,2,65,99,95,Low,44.0,,0
+S0349,Secondary,Male,13,Urban,6,3,,Received,None,No,None,One,4,No,4,5,,2,69,91,94,,60.0,,0
+S0350,University,Female,21,Urban,4,1,2490.0,Not received,None,No,Primary,One,3,Yes,3,,4,5,68,94,90,Low,,2.87,0
+S0351,Secondary,Female,15,Urban,8,2,1680.0,Received,None,No,None,One,5,Yes,4,1,4,4,71,90,87,None,58.0,,0
+S0352,University,Male,23,Rural,10,6,1040.0,Received,None,Yes,,Both,1,Yes,3,5,3,3,54,90,90,None,,2.13,0
+S0353,Secondary,Male,15,Urban,6,2,1960.0,Received,None,No,None,None,4,Yes,4,3,2,4,67,92,92,None,52.0,,0
+S0354,University,Female,19,Urban,8,5,1850.0,Not received,Scholarship,No,None,One,4,Yes,5,4,4,4,62,76,75,Low,,2.73,0
+S0355,University,Male,26,Rural,5,2,2280.0,Not received,Loan,Yes,Secondary,One,3,Yes,3,3,,3,86,95,91,Low,,3.27,0
+S0356,Primary,Female,7,Urban,6,4,1910.0,Received,None,No,None,One,3,No,5,1,4,2,65,98,89,Low,52.0,,0
+S0357,Secondary,Female,14,Rural,7,1,3340.0,Received,None,No,Tertiary,Both,4,No,5,2,5,4,85,99,95,Low,75.0,,0
+S0358,Secondary,Female,14,Rural,3,2,2470.0,Received,None,No,None,Both,3,Yes,4,3,3,2,77,92,85,High,60.0,,0
+S0359,University,Female,22,Rural,4,2,2660.0,Received,None,No,Primary,Both,5,No,2,1,5,3,63,92,84,Low,,3.53,0
+S0360,Secondary,Female,16,Rural,6,3,1310.0,Received,Scholarship,No,Primary,None,3,Yes,4,5,2,3,41,82,87,Low,41.0,,0
+S0361,University,Female,20,Rural,10,5,1120.0,Received,Loan,No,,One,1,Yes,4,3,5,5,71,87,87,None,,3.33,0
+S0362,Secondary,Male,16,Rural,6,2,2030.0,Not received,None,No,None,Both,1,Yes,2,2,3,3,61,87,83,High,52.0,,0
+S0363,Primary,Male,8,Urban,6,2,3500.0,Not received,None,No,Tertiary,Both,4,No,4,1,5,5,79,95,97,Low,70.0,,0
+S0364,Primary,Male,8,Rural,7,5,1800.0,Not received,None,No,Primary,One,4,Yes,3,2,4,2,65,93,99,None,58.0,,0
+S0365,Primary,Male,10,Rural,4,0,1550.0,Received,None,No,Primary,One,1,No,4,3,3,3,55,93,80,Low,39.0,,1
+S0366,University,Female,22,Rural,7,2,2790.0,Received,None,No,Tertiary,One,5,Yes,3,3,2,1,52,75,88,None,,2.4,0
+S0367,Primary,Male,7,Rural,6,3,2130.0,Received,Scholarship,No,None,,4,Yes,3,5,2,4,60,91,96,Low,48.0,,0
+S0368,Secondary,Female,14,Rural,7,3,2280.0,Not received,None,No,Secondary,Both,4,No,2,1,4,4,71,92,98,None,60.0,,0
+S0369,Secondary,Female,17,Rural,4,0,1320.0,Received,None,No,None,One,4,No,1,3,3,5,42,85,91,None,24.0,,1
+S0370,Secondary,Female,15,Rural,5,2,1980.0,Not received,None,No,None,None,2,No,1,4,4,1,38,85,86,Low,12.0,,1
+S0371,University,Female,21,Urban,5,2,2340.0,Received,Loan,No,Secondary,Both,3,Yes,4,1,3,1,76,89,91,Low,,4.0,0
+S0372,Secondary,Female,13,Rural,7,4,970.0,Not received,Scholarship,No,Primary,None,4,No,2,2,5,3,59,93,90,Low,49.0,,0
+S0373,Secondary,Male,13,Urban,5,3,2340.0,Not received,None,No,Primary,None,5,Yes,4,3,5,3,54,92,82,None,58.0,,0
+S0374,Primary,Male,12,Rural,5,3,2120.0,Received,None,No,None,One,5,No,4,4,2,4,51,96,86,,30.0,,1
+S0375,University,Female,22,Urban,6,2,2190.0,Not received,Loan,No,Primary,Both,3,Yes,5,3,5,3,88,95,90,High,,4.0,0
+S0376,University,Male,20,Rural,6,2,1500.0,Received,Loan,No,Primary,One,,Yes,3,2,1,2,47,78,78,Low,,1.2,1
+S0377,Primary,Male,8,Urban,3,1,2100.0,Not received,None,No,Primary,None,4,Yes,3,3,1,5,69,95,81,None,48.0,,0
+S0378,Primary,Male,12,Rural,5,3,1500.0,Received,None,No,None,One,5,No,4,2,3,2,51,91,82,Low,32.0,,1
+S0379,Secondary,Female,13,Urban,7,4,2140.0,Not received,Scholarship,No,Primary,None,5,Yes,3,5,4,5,66,97,90,None,77.0,,0
+S0380,Primary,Male,8,Rural,12,7,1180.0,Received,None,No,None,One,3,Yes,4,1,5,5,87,100,99,High,76.0,,0
+S0381,Secondary,Female,14,Rural,11,5,,Received,Scholarship,No,None,None,4,Yes,5,1,5,5,89,91,100,High,86.0,,0
+S0382,Primary,Female,9,Rural,7,2,3500.0,Not received,None,No,Tertiary,Both,2,Yes,5,3,2,3,49,93,86,High,54.0,,0
+S0383,Primary,Female,7,Urban,9,2,1000.0,Received,Scholarship,No,None,Both,4,No,1,4,3,4,46,81,88,None,18.0,,1
+S0384,Secondary,Male,14,Rural,8,5,1290.0,Not received,None,No,None,None,,No,3,4,5,4,57,90,79,High,46.0,,0
+S0385,Primary,Female,7,Rural,6,4,1990.0,Not received,None,No,,Both,3,Yes,1,2,4,4,69,96,75,None,55.0,,0
+S0386,Primary,Male,9,Rural,2,1,1720.0,Received,Scholarship,No,Secondary,None,5,No,2,5,3,3,81,97,92,,69.0,,0
+S0387,Secondary,Female,16,Rural,7,3,2400.0,Not received,None,No,,Both,2,No,,2,3,3,71,96,89,High,58.0,,0
+S0388,University,Female,19,Rural,4,1,1560.0,Not received,Loan,No,Primary,None,1,Yes,2,1,3,2,61,90,78,Low,,2.93,0
+S0389,University,Male,24,Rural,4,1,1650.0,Not received,Loan,No,Primary,One,1,No,2,5,3,2,48,83,79,High,,1.07,1
+S0390,University,Female,21,Rural,6,4,,Not received,Loan,No,Secondary,Both,,Yes,5,3,3,5,75,92,84,None,,3.13,0
+S0391,Secondary,Male,16,Rural,5,3,1980.0,Received,None,No,Primary,One,4,Yes,1,,3,2,51,89,91,Low,53.0,,0
+S0392,Secondary,Male,16,Rural,6,4,2150.0,Not received,None,No,None,Both,5,Yes,5,3,2,3,51,91,88,None,48.0,,0
+S0393,Primary,Male,7,Rural,7,1,2320.0,Not received,None,No,None,Both,2,Yes,4,3,4,4,60,91,89,Low,58.0,,0
+S0394,University,Male,22,Rural,6,2,2020.0,Not received,None,No,None,None,1,No,1,3,4,4,43,68,82,None,,0.27,1
+S0395,University,Female,20,Rural,8,5,2100.0,Not received,Loan,No,Primary,Both,5,No,1,1,2,4,86,90,100,None,,3.87,0
+S0396,University,Female,22,Rural,3,1,1670.0,Received,Loan,No,None,One,3,Yes,5,4,3,2,48,99,97,Low,,2.4,0
+S0397,University,Male,21,Urban,8,5,2290.0,Not received,Loan,No,Primary,None,4,Yes,4,3,4,,72,94,91,Low,,3.47,0
+S0398,University,Female,20,Rural,6,4,2030.0,Not received,None,Yes,None,One,2,Yes,3,2,,3,73,93,89,High,,3.4,0
+S0399,Secondary,Male,16,Urban,4,1,2680.0,Not received,None,Yes,None,One,3,Yes,4,5,3,,64,92,96,None,54.0,,0
+S0400,University,Male,19,Urban,4,1,2090.0,Received,None,No,,One,5,Yes,5,1,4,5,53,77,93,Low,,2.87,0
+S0401,Secondary,Male,15,Urban,5,2,3500.0,Received,None,No,Tertiary,Both,3,No,3,2,3,3,52,81,89,Low,46.0,,0
+S0402,University,Male,21,Rural,7,5,2440.0,Not received,Loan,No,Primary,Both,4,Yes,3,3,2,2,78,90,100,None,,3.0,0
+S0403,Secondary,Male,16,Rural,6,4,2390.0,Received,None,No,None,Both,4,Yes,5,5,3,3,68,91,94,None,60.0,,0
+S0404,University,Female,21,Urban,10,6,1350.0,Received,Loan,No,Secondary,None,1,Yes,5,5,2,5,59,87,89,None,,2.4,0
+S0405,Secondary,Male,14,Rural,9,5,2290.0,Not received,Scholarship,No,None,Both,5,Yes,3,1,3,2,58,91,90,Low,50.0,,0
+S0406,Primary,Male,12,Rural,7,4,2030.0,Received,Scholarship,No,Primary,None,4,No,2,2,4,3,32,81,86,Low,24.0,,1
+S0407,Primary,Female,9,Urban,9,3,1460.0,Received,Scholarship,No,Tertiary,None,4,Yes,5,4,1,4,51,86,96,Low,54.0,,0
+S0408,Secondary,Female,16,Rural,5,2,2710.0,Received,Scholarship,No,None,Both,3,Yes,4,4,4,2,67,90,88,Low,57.0,,0
+S0409,University,Female,20,Rural,8,4,1690.0,Received,None,No,Primary,Both,2,No,3,5,2,4,38,81,73,Low,,1.4,1
+S0410,University,Female,21,Rural,5,3,990.0,Received,Loan,Yes,Primary,None,1,No,4,4,1,2,56,88,83,None,,0.93,1
+S0411,Secondary,Male,17,Rural,3,1,2160.0,Received,None,No,None,Both,4,Yes,5,1,3,4,89,99,93,None,93.0,,0
+S0412,Secondary,Female,16,Rural,5,3,2130.0,Not received,None,No,Primary,One,3,Yes,4,4,4,2,65,86,88,Low,38.0,,1
+S0413,University,Female,19,Rural,3,1,2210.0,Received,Scholarship,No,None,One,4,No,4,2,4,4,54,79,84,High,,3.53,0
+S0414,University,Female,21,Rural,7,2,1440.0,Received,Loan,No,None,Both,1,Yes,4,5,1,1,54,85,87,None,,2.74,0
+S0415,Primary,Female,8,Rural,3,1,2010.0,Received,None,No,None,None,5,Yes,5,3,3,5,92,100,100,High,74.0,,0
+S0416,Primary,Female,12,Rural,6,2,1300.0,Received,None,No,None,None,,No,5,3,3,2,66,94,100,High,58.0,,0
+S0417,Primary,Male,8,Rural,8,5,1230.0,Not received,None,No,None,,3,No,5,3,4,3,70,89,91,None,50.0,,0
+S0418,University,Female,22,Urban,5,1,2310.0,Not received,Scholarship,No,None,Both,2,Yes,4,1,5,3,79,95,89,,,4.0,0
+S0419,University,Male,21,Urban,7,2,2810.0,Not received,Loan,No,Secondary,Both,3,No,5,3,1,2,35,77,80,Low,,1.07,1
+S0420,Primary,Female,11,Rural,5,3,1620.0,Received,None,No,None,None,3,Yes,1,3,3,1,51,91,91,Low,35.0,,1
+S0421,Secondary,Female,14,Rural,6,4,2230.0,Received,None,No,Primary,Both,4,Yes,4,1,3,2,86,100,94,None,71.0,,0
+S0422,Secondary,Male,14,Rural,5,2,2460.0,Received,None,No,Secondary,One,5,No,4,5,4,4,66,92,92,High,65.0,,0
+S0423,Secondary,Male,15,Urban,4,2,1690.0,Not received,None,No,None,None,1,No,3,3,4,3,34,83,86,Low,32.0,,1
+S0424,University,Male,24,Rural,7,3,,Received,Loan,No,Tertiary,Both,4,No,2,5,3,,40,86,97,Low,,1.87,1
+S0425,Primary,Female,10,Rural,4,1,2450.0,Not received,None,No,Secondary,Both,5,Yes,,2,4,3,78,84,97,Low,63.0,,0
+S0426,University,Female,20,Urban,7,5,1860.0,Received,Scholarship,No,None,One,4,Yes,4,4,4,4,89,95,94,High,,3.67,0
+S0427,University,Male,19,Urban,6,4,3020.0,Received,None,No,Tertiary,Both,4,Yes,4,3,3,2,51,81,83,High,,1.53,1
+S0428,Primary,Female,7,Urban,7,3,2790.0,Received,None,No,Secondary,Both,5,Yes,2,2,3,3,70,96,95,Low,64.0,,0
+S0429,Primary,Female,10,Rural,4,2,2510.0,Received,None,No,Secondary,Both,3,Yes,3,3,2,1,54,87,80,Low,38.0,,1
+S0430,University,Female,21,Rural,7,4,1590.0,Not received,Loan,No,None,Both,4,No,4,1,4,3,79,86,91,High,,3.87,0
+S0431,Primary,Male,7,Urban,10,6,2170.0,Received,None,No,None,None,1,No,3,3,4,5,55,88,90,High,38.0,,1
+S0432,University,Female,20,Urban,5,3,1360.0,Received,None,Yes,None,None,1,No,4,5,2,5,35,74,87,None,,0.0,1
+S0433,Secondary,Female,17,Urban,5,2,2560.0,Not received,None,No,Secondary,Both,2,Yes,4,2,3,5,75,95,98,Low,73.0,,0
+S0434,University,Female,21,Rural,5,1,1250.0,Received,Loan,No,Primary,One,3,No,3,5,2,1,32,77,78,Low,,1.53,1
+S0435,Primary,Male,9,Rural,10,4,1770.0,Received,None,No,Primary,One,5,No,4,2,5,5,89,100,96,Low,85.0,,0
+S0436,Primary,Female,8,Urban,6,4,1530.0,Received,None,No,Primary,One,4,No,3,3,5,4,53,89,83,None,42.0,,0
+S0437,University,Female,19,Rural,5,3,1990.0,Received,Loan,No,Tertiary,One,4,No,3,4,1,2,70,95,89,None,,2.8,0
+S0438,Secondary,Female,15,Rural,12,7,980.0,Received,None,No,Secondary,None,4,No,3,2,5,3,51,100,87,Low,47.0,,0
+S0439,Secondary,Female,16,Urban,5,2,1950.0,Received,None,No,Secondary,Both,3,No,3,3,3,3,47,88,98,None,57.0,,0
+S0440,Secondary,Male,17,Rural,7,3,2550.0,Received,None,No,None,Both,3,Yes,3,3,1,5,42,94,77,None,43.0,,0
+S0441,Primary,Female,11,Urban,9,2,1980.0,Received,Scholarship,No,Secondary,None,5,No,5,4,2,3,100,100,100,High,78.0,,0
+S0442,Secondary,Female,17,Rural,4,2,3500.0,Not received,None,No,Secondary,Both,4,Yes,5,2,5,4,75,93,93,Low,75.0,,0
+S0443,Secondary,Female,15,Urban,4,2,1720.0,Received,None,Yes,Primary,Both,5,No,4,4,4,1,69,95,88,High,62.0,,0
+S0444,University,Female,19,Rural,3,1,2960.0,Not received,None,No,Primary,,2,Yes,5,1,3,2,75,96,100,Low,,3.93,0
+S0445,Primary,Male,7,Urban,7,1,2320.0,Received,Scholarship,No,Secondary,One,5,No,1,2,3,4,60,96,88,Low,52.0,,0
+S0446,Secondary,Male,14,Rural,6,4,1690.0,Received,None,No,Secondary,Both,4,Yes,,2,3,,63,90,90,None,68.0,,0
+S0447,University,Female,21,Rural,6,1,1550.0,Received,Scholarship,Yes,None,One,3,Yes,3,5,2,3,49,82,88,Low,,2.87,0
+S0448,Primary,Female,10,Rural,4,3,1350.0,Received,Scholarship,No,Primary,,5,No,1,3,4,3,77,97,91,High,56.0,,0
+S0449,Primary,Female,11,Rural,7,2,1800.0,Received,None,No,Secondary,One,3,No,5,3,5,3,70,89,82,Low,60.0,,0
+S0450,Primary,Male,11,Rural,8,6,,Received,None,No,None,One,3,No,,5,2,4,68,95,88,None,47.0,,0
+S0451,University,Male,21,Rural,6,4,1910.0,Not received,Loan,No,Tertiary,One,1,Yes,4,2,3,3,70,86,89,Low,,3.6,0
+S0452,University,Female,23,Rural,7,4,2150.0,Not received,Loan,No,Secondary,,3,Yes,5,5,2,4,43,76,83,None,,1.87,1
+S0453,University,Female,22,Urban,7,2,1590.0,Received,Loan,Yes,None,One,4,No,3,5,5,5,75,86,95,High,,3.33,0
+S0454,Primary,Male,11,Rural,9,4,2400.0,Received,None,No,Secondary,Both,4,Yes,3,1,3,2,56,92,92,Low,48.0,,0
+S0455,Secondary,Female,14,Rural,9,2,1610.0,Received,None,No,Secondary,None,,No,4,1,4,5,75,95,100,Low,81.0,,0
+S0456,Secondary,Male,13,Rural,6,3,1740.0,Received,None,No,None,None,1,Yes,2,3,5,4,67,84,89,High,52.0,,0
+S0457,University,Female,19,Urban,10,5,1850.0,Not received,Loan,No,None,Both,4,Yes,5,4,4,3,72,88,95,High,,2.93,0
+S0458,Primary,Male,9,Urban,6,3,1760.0,Not received,None,No,Primary,One,5,Yes,5,1,4,5,68,95,97,None,69.0,,0
+S0459,University,Female,20,Rural,8,5,,Not received,None,Yes,None,One,,Yes,4,5,2,2,55,79,75,Low,,1.87,1
+S0460,Primary,Female,12,Rural,7,3,1690.0,Received,Scholarship,No,None,One,3,No,1,1,4,5,26,85,93,None,28.0,,1
+S0461,Secondary,Male,14,Urban,8,4,1270.0,Received,None,Yes,None,None,2,No,3,5,3,2,50,82,82,Low,23.0,,1
+S0462,Secondary,Male,15,Rural,3,1,2350.0,Not received,None,Yes,None,Both,5,No,4,3,4,5,55,97,90,Low,64.0,,0
+S0463,University,Male,20,Urban,4,0,3500.0,Not received,Loan,No,Secondary,Both,4,No,4,2,4,3,70,95,93,High,,4.0,0
+S0464,University,Female,19,Urban,10,7,2470.0,Received,Loan,No,None,One,1,Yes,3,3,3,2,60,85,93,Low,,3.0,0
+S0465,Secondary,Female,15,Rural,6,3,2350.0,Not received,None,No,None,One,2,Yes,1,3,5,2,54,80,82,Low,34.0,,1
+S0466,Secondary,Male,15,Rural,3,1,2520.0,Received,None,No,None,One,5,No,3,4,1,2,55,84,83,High,43.0,,0
+S0467,Secondary,Male,15,Rural,9,5,1290.0,Received,None,No,None,None,4,No,2,2,4,5,51,88,77,Low,49.0,,0
+S0468,University,Male,22,Rural,2,1,2600.0,Not received,Loan,No,Primary,One,4,Yes,3,1,4,2,63,87,96,Low,,3.73,0
+S0469,University,Female,22,Rural,5,2,1830.0,Received,Loan,No,Primary,One,3,Yes,5,5,4,4,53,83,78,None,,1.67,1
+S0470,University,Female,22,Rural,4,1,1290.0,Received,None,Yes,Primary,One,4,Yes,3,4,2,1,57,85,88,Low,,2.33,0
+S0471,University,Male,21,Rural,7,2,,Received,Loan,No,Secondary,One,3,Yes,4,5,1,3,63,78,75,Low,,3.13,0
+S0472,Secondary,Female,13,Rural,8,6,1460.0,Not received,None,No,Primary,One,3,Yes,3,2,1,3,58,89,85,None,42.0,,0
+S0473,Secondary,Male,13,Rural,4,3,,Not received,None,Yes,Secondary,Both,2,No,4,2,2,2,53,86,89,Low,40.0,,0
+S0474,University,Male,20,Rural,5,4,1810.0,Not received,Loan,No,,Both,1,Yes,4,2,2,2,65,95,88,None,,3.0,0
+S0475,Secondary,Male,15,Rural,4,3,2330.0,Received,None,No,Secondary,None,2,Yes,4,3,2,1,51,98,93,Low,53.0,,0
+S0476,Primary,Male,7,Rural,7,4,2130.0,Received,None,No,Primary,One,4,Yes,3,3,3,4,71,94,86,Low,62.0,,0
+S0477,University,Male,21,Rural,9,5,2470.0,Not received,None,No,Primary,One,4,Yes,4,4,2,2,76,90,100,None,,3.47,0
+S0478,Primary,Male,10,Rural,7,2,2190.0,Received,Scholarship,No,Secondary,Both,3,Yes,3,2,2,2,69,90,87,Low,68.0,,0
+S0479,University,Male,22,Urban,4,2,3500.0,Not received,Loan,No,Secondary,Both,4,Yes,3,3,5,5,100,100,100,High,,4.0,0
+S0480,Secondary,Male,13,Urban,3,0,1840.0,Received,None,No,None,One,2,Yes,4,3,,3,51,76,85,None,49.0,,0
+S0481,University,Female,22,Rural,9,5,1220.0,Received,Loan,No,Secondary,None,5,Yes,1,3,2,1,63,88,84,None,,2.93,0
+S0482,University,Female,22,Rural,5,3,2710.0,Received,None,Yes,Primary,Both,5,Yes,4,5,4,3,61,82,86,None,,3.4,0
+S0483,University,Female,22,Rural,6,1,1830.0,Not received,Scholarship,No,None,Both,3,Yes,4,4,2,,58,86,84,None,,2.47,0
+S0484,University,Female,21,Rural,6,3,1200.0,Received,Loan,No,,One,1,Yes,3,4,3,3,50,83,89,High,,2.27,0
+S0485,Secondary,Female,13,Urban,4,2,3500.0,Received,None,No,None,Both,5,Yes,5,3,1,5,62,90,89,Low,62.0,,0
+S0486,Secondary,Female,14,Urban,6,3,1510.0,Received,None,No,Tertiary,None,3,No,3,4,3,1,48,88,87,,43.0,,0
+S0487,Secondary,Female,13,Rural,10,5,1280.0,Received,None,Yes,Primary,None,3,Yes,3,3,1,5,56,84,87,None,40.0,,0
+S0488,Primary,Male,11,Rural,7,2,2410.0,Not received,None,No,None,,5,No,4,,4,3,88,99,100,Low,77.0,,0
+S0489,Secondary,Female,16,Rural,5,2,1040.0,Received,Scholarship,No,None,Both,2,Yes,2,5,2,3,41,83,77,None,33.0,,1
+S0490,Primary,Female,12,Rural,9,6,2370.0,Not received,None,No,Secondary,Both,5,No,3,2,5,2,71,87,97,High,47.0,,0
+S0491,Primary,Male,7,Urban,6,5,2150.0,Received,None,No,Secondary,Both,5,Yes,5,4,3,5,70,95,86,Low,63.0,,0
+S0492,Primary,Female,11,Rural,3,1,3380.0,Received,None,No,Primary,Both,3,No,3,1,4,3,81,95,100,Low,74.0,,0
+S0493,Secondary,Female,17,Rural,10,6,2520.0,Received,None,No,Secondary,One,2,No,3,3,1,1,38,87,88,High,36.0,,1
+S0494,University,Female,20,Urban,4,2,2400.0,Received,Loan,No,Secondary,Both,2,No,5,4,3,3,61,87,90,None,,1.93,1
+S0495,Secondary,Male,16,Rural,6,3,1860.0,Not received,None,No,Secondary,None,2,Yes,2,4,4,2,73,97,100,Low,66.0,,0
+S0496,University,Female,21,Urban,7,4,1680.0,Received,Loan,Yes,Secondary,One,4,Yes,2,5,4,4,61,86,93,Low,,2.33,0
+S0497,University,Male,24,Rural,11,4,2010.0,Received,Loan,No,Primary,One,2,No,3,5,5,4,61,86,84,None,,1.8,1
+S0498,Primary,Male,9,Urban,7,4,2220.0,Received,Scholarship,No,Primary,None,2,No,5,3,2,,41,91,89,,38.0,,1
+S0499,Primary,Female,10,Urban,7,3,1940.0,Received,Scholarship,No,None,None,5,Yes,2,2,5,4,73,89,93,,65.0,,0
+S0500,University,Female,20,Urban,4,2,2120.0,Not received,Loan,No,Secondary,Both,4,Yes,2,5,1,1,51,83,81,Low,,2.13,0
+S0501,University,Female,21,Rural,8,2,1850.0,Received,Loan,No,Secondary,One,4,Yes,4,3,3,3,58,83,89,Low,,2.13,0
+S0502,Primary,Male,11,Rural,6,2,1940.0,Received,None,No,None,One,5,No,3,5,2,4,73,94,100,High,67.0,,0
+S0503,Primary,Female,8,Urban,12,7,1190.0,Received,None,No,Primary,One,5,Yes,3,1,3,4,73,93,96,Low,67.0,,0
+S0504,University,Male,19,Rural,7,5,1410.0,Received,Loan,No,Primary,Both,3,No,1,3,2,4,33,73,76,High,,0.0,1
+S0505,University,Male,22,Rural,9,4,1460.0,Received,Scholarship,Yes,None,One,1,Yes,2,5,2,,51,82,74,None,,0.67,1
+S0506,Primary,Female,9,Rural,6,3,1780.0,Received,None,No,None,One,5,Yes,3,4,1,3,63,93,84,None,37.0,,1
+S0507,Secondary,Female,13,Rural,5,3,3370.0,Not received,Scholarship,No,Tertiary,Both,5,Yes,3,2,4,5,69,94,86,None,65.0,,0
+S0508,Primary,Female,11,Rural,8,6,2770.0,Not received,Scholarship,No,None,Both,4,Yes,4,3,2,5,70,87,82,Low,51.0,,0
+S0509,Secondary,Female,13,Urban,5,3,2280.0,Not received,Scholarship,Yes,None,Both,3,No,5,3,3,2,32,89,81,Low,24.0,,1
+S0510,Secondary,Female,13,Rural,8,3,1290.0,Received,None,No,Primary,One,2,Yes,4,2,5,,84,93,94,None,57.0,,0
+S0511,University,Female,21,Urban,5,3,1940.0,Not received,Loan,No,Primary,One,3,No,4,3,4,1,60,82,80,None,,1.93,1
+S0512,University,Female,21,Rural,8,4,810.0,Received,Scholarship,Yes,Primary,None,5,No,4,3,5,3,78,95,91,None,,3.4,0
+S0513,Secondary,Male,15,Rural,6,3,1640.0,Received,Scholarship,No,None,One,3,No,3,4,2,2,63,88,92,Low,38.0,,1
+S0514,University,Female,19,Rural,5,3,1200.0,Received,Scholarship,Yes,None,One,1,Yes,4,4,3,3,22,76,68,Low,,0.2,1
+S0515,Secondary,Male,13,Rural,8,6,950.0,Received,Scholarship,No,Secondary,None,,No,2,3,4,2,48,89,87,None,29.0,,1
+S0516,Secondary,Male,14,Urban,8,1,1360.0,Received,None,No,Primary,Both,3,No,4,2,5,3,74,94,90,High,76.0,,0
+S0517,Secondary,Male,17,Urban,5,4,2340.0,Received,None,No,Primary,Both,4,No,4,4,1,1,78,99,84,High,53.0,,0
+S0518,Secondary,Female,14,Urban,9,4,1190.0,Received,None,No,Primary,Both,2,No,2,3,1,3,57,88,83,Low,42.0,,0
+S0519,University,Female,20,Rural,6,3,2500.0,Not received,Loan,No,Secondary,One,2,Yes,4,3,3,,54,82,87,None,,3.07,0
+S0520,Primary,Female,12,Rural,3,2,1260.0,Received,None,No,None,One,5,Yes,3,5,2,3,45,93,86,None,35.0,,1
+S0521,Primary,Male,9,Rural,3,0,3350.0,Not received,None,No,Secondary,Both,5,Yes,4,1,5,2,61,95,97,High,94.0,,0
+S0522,Secondary,Male,17,Urban,3,1,2060.0,Received,None,No,None,One,4,Yes,4,2,3,1,73,88,91,None,76.0,,0
+S0523,Secondary,Female,16,Urban,6,2,2470.0,Not received,None,No,None,One,3,No,1,3,2,2,42,91,92,High,39.0,,1
+S0524,University,Female,21,Urban,4,3,2060.0,Not received,None,Yes,Primary,None,3,Yes,5,5,2,3,73,88,88,None,,3.47,0
+S0525,Secondary,Female,14,Rural,7,3,1510.0,Received,None,No,None,One,3,No,2,3,3,2,35,86,75,None,12.0,,1
+S0526,Primary,Male,8,Rural,11,4,2250.0,Received,Scholarship,No,Primary,None,3,No,1,2,5,3,86,99,91,None,62.0,,0
+S0527,Secondary,Male,15,Urban,5,2,2240.0,Received,Scholarship,No,Primary,,4,Yes,5,2,5,4,62,97,92,High,63.0,,0
+S0528,University,Female,21,Rural,3,1,1640.0,Not received,Loan,No,None,One,2,Yes,5,3,2,3,79,85,100,High,,3.73,0
+S0529,Secondary,Male,14,Urban,7,5,2150.0,Received,None,Yes,Primary,One,3,Yes,3,3,3,2,55,91,87,None,48.0,,0
+S0530,Primary,Male,7,Rural,4,2,1810.0,Received,None,No,Primary,Both,3,No,1,4,4,4,55,93,88,Low,36.0,,1
+S0531,Primary,Male,8,Urban,6,3,3500.0,Received,None,No,Secondary,Both,4,No,5,2,3,3,81,94,100,,67.0,,0
+S0532,Secondary,Female,16,Rural,6,4,1520.0,Received,None,No,Primary,Both,4,No,2,2,3,,70,100,94,None,48.0,,0
+S0533,Secondary,Female,17,Rural,4,1,2540.0,Not received,None,No,Tertiary,,3,Yes,2,4,1,4,44,76,84,None,36.0,,1
+S0534,Secondary,Female,16,Rural,5,2,1820.0,Received,None,No,None,One,3,No,1,4,3,4,45,83,76,Low,32.0,,1
+S0535,Secondary,Female,13,Rural,5,2,1490.0,Received,Scholarship,No,Primary,One,4,Yes,1,3,2,2,55,83,89,None,46.0,,0
+S0536,Primary,Male,11,Urban,5,2,3070.0,Not received,None,No,Primary,Both,5,Yes,4,,3,4,79,98,97,Low,73.0,,0
+S0537,Primary,Male,8,Rural,9,4,,Received,None,No,Primary,None,5,Yes,2,2,2,4,63,100,90,High,63.0,,0
+S0538,Secondary,Female,13,Rural,6,2,3290.0,Received,None,No,Secondary,Both,4,Yes,5,1,3,3,73,95,96,Low,68.0,,0
+S0539,Secondary,Male,16,Urban,7,3,2620.0,Received,None,No,Secondary,Both,3,No,5,2,3,4,90,100,89,None,72.0,,0
+S0540,University,Female,19,Rural,4,1,2250.0,Received,Scholarship,No,None,None,2,Yes,3,2,3,3,81,92,98,High,,3.93,0
+S0541,Primary,Female,7,Rural,10,5,1690.0,Received,Scholarship,No,Tertiary,Both,2,No,1,1,3,1,42,88,85,None,38.0,,1
+S0542,Primary,Female,12,Rural,7,1,1420.0,Received,None,No,Primary,Both,4,No,3,4,3,3,59,86,91,None,47.0,,0
+S0543,University,Male,19,Rural,4,2,1750.0,Received,None,No,Primary,Both,1,Yes,3,2,2,4,67,80,93,None,,3.0,0
+S0544,Primary,Male,7,Rural,6,5,1230.0,Received,None,No,Primary,Both,5,No,4,3,5,3,52,96,94,Low,58.0,,0
+S0545,Secondary,Female,15,Rural,4,1,1660.0,Received,Scholarship,No,Primary,One,5,Yes,2,3,4,3,69,93,89,Low,55.0,,0
+S0546,University,Female,23,Rural,8,5,1400.0,Received,None,No,Tertiary,One,5,Yes,4,4,4,3,88,94,90,None,,3.93,0
+S0547,Primary,Female,12,Rural,5,4,2950.0,Not received,None,No,Secondary,Both,4,No,3,4,2,4,76,99,93,None,68.0,,0
+S0548,Primary,Male,8,Rural,5,2,1820.0,Not received,Scholarship,No,None,One,5,No,3,1,4,4,66,93,87,High,51.0,,0
+S0549,Primary,Female,12,Rural,5,2,2030.0,Received,None,No,None,One,5,No,2,3,5,3,93,100,98,High,79.0,,0
+S0550,Primary,Male,10,Rural,8,4,1500.0,Received,None,No,None,Both,4,No,3,1,4,3,68,97,95,Low,65.0,,0
+S0551,University,Female,21,Urban,9,4,2130.0,Received,Loan,Yes,None,Both,4,No,4,4,2,2,53,78,89,Low,,2.4,0
+S0552,Secondary,Male,14,Urban,6,4,2030.0,Received,Scholarship,No,None,Both,2,No,5,5,1,3,66,97,87,Low,58.0,,0
+S0553,Primary,Female,12,Rural,8,3,2380.0,Received,Scholarship,No,Secondary,One,5,No,2,3,5,4,82,95,100,Low,72.0,,0
+S0554,Primary,Male,11,Rural,3,2,3310.0,Not received,None,No,Primary,Both,,Yes,3,3,4,5,62,95,89,High,69.0,,0
+S0555,Secondary,Male,13,Rural,5,3,1950.0,Received,Scholarship,No,Primary,One,3,Yes,5,4,4,4,69,88,96,None,69.0,,0
+S0556,Primary,Male,9,Urban,8,2,1750.0,Not received,None,No,None,One,4,Yes,4,3,2,2,85,86,95,Low,55.0,,0
+S0557,Primary,Male,7,Urban,4,1,1920.0,Received,None,No,None,Both,3,Yes,3,3,3,1,83,100,100,None,61.0,,0
+S0558,Primary,Male,10,Urban,11,4,1700.0,Received,None,No,Primary,None,3,Yes,3,4,2,4,70,95,92,High,50.0,,0
+S0559,Primary,Male,9,Urban,6,3,2700.0,Received,None,No,None,Both,3,No,5,3,2,2,38,91,78,None,29.0,,1
+S0560,Primary,Male,8,Urban,7,0,2560.0,Not received,Scholarship,No,Primary,One,4,Yes,3,2,5,3,54,91,83,Low,50.0,,0
+S0561,Secondary,Male,13,Rural,6,3,1360.0,Received,None,No,Secondary,Both,3,No,4,5,2,4,54,85,77,Low,28.0,,1
+S0562,Secondary,Male,13,Urban,8,4,2830.0,Not received,None,No,Primary,Both,3,Yes,5,4,4,3,56,98,88,Low,63.0,,0
+S0563,University,Female,19,Rural,12,5,1580.0,Not received,None,Yes,Primary,One,4,Yes,1,5,2,2,50,90,85,High,,1.13,1
+S0564,Primary,Female,11,Rural,4,1,2430.0,Received,None,No,Primary,Both,4,Yes,4,2,5,3,61,100,96,Low,74.0,,0
+S0565,University,Female,19,Rural,5,3,1310.0,Received,None,Yes,Primary,None,1,Yes,2,5,2,4,46,93,91,Low,,1.87,1
+S0566,University,Female,20,Urban,10,5,1610.0,Received,Loan,No,Primary,None,5,Yes,4,2,5,2,60,85,79,Low,,3.47,0
+S0567,Primary,Female,10,Rural,5,4,1730.0,Not received,Scholarship,No,Secondary,One,5,Yes,2,3,3,2,57,95,81,Low,54.0,,0
+S0568,Primary,Female,7,Rural,7,2,1530.0,Received,None,No,Tertiary,Both,5,No,3,4,4,4,65,92,95,High,52.0,,0
+S0569,University,Female,20,Rural,7,1,1180.0,Received,Scholarship,No,Primary,None,3,Yes,4,4,2,4,55,96,90,High,,3.07,0
+S0570,University,Female,19,Urban,9,3,2570.0,Not received,Loan,Yes,None,One,,Yes,4,3,3,4,67,95,82,High,,3.07,0
+S0571,University,Female,19,Rural,8,2,1480.0,Received,Loan,Yes,Secondary,None,4,Yes,2,5,4,5,71,99,89,,,3.67,0
+S0572,Secondary,Male,13,Rural,5,0,1380.0,Received,None,No,Secondary,None,2,Yes,3,2,2,1,79,88,98,Low,64.0,,0
+S0573,Secondary,Female,17,Rural,6,3,2210.0,Not received,None,No,,One,4,Yes,4,3,3,2,50,87,100,None,40.0,,0
+S0574,University,Male,21,Rural,6,2,1490.0,Not received,Loan,Yes,None,None,2,Yes,2,5,5,4,53,83,87,High,,1.94,1
+S0575,University,Female,19,Urban,9,3,2890.0,Received,None,No,Secondary,Both,2,Yes,5,2,4,3,55,75,83,Low,,3.07,0
+S0576,Secondary,Female,16,Urban,6,2,2370.0,Received,None,No,Primary,Both,5,No,1,2,2,3,44,76,87,Low,45.0,,0
+S0577,Secondary,Female,15,Rural,6,4,1850.0,Not received,Scholarship,Yes,Tertiary,One,4,No,4,5,1,4,41,78,79,High,29.0,,1
+S0578,University,Female,19,Urban,5,2,3500.0,Not received,Scholarship,No,Primary,Both,2,Yes,4,4,1,3,51,86,71,None,,3.13,0
+S0579,Primary,Male,10,Rural,4,1,2000.0,Not received,None,No,None,None,3,No,2,2,1,3,41,85,84,None,22.0,,1
+S0580,Secondary,Female,15,Rural,6,4,1610.0,Received,None,No,Secondary,Both,3,No,4,3,2,3,41,82,87,None,22.0,,1
+S0581,University,Female,19,Rural,8,6,1500.0,Received,Scholarship,Yes,Secondary,None,1,Yes,3,4,1,2,57,85,77,None,,1.87,1
+S0582,Primary,Male,10,Urban,6,1,3220.0,Not received,None,Yes,None,Both,3,Yes,5,1,2,4,74,93,89,Low,76.0,,0
+S0583,University,Female,19,Urban,9,6,1640.0,Received,Loan,Yes,Secondary,One,3,Yes,1,5,2,1,57,85,83,High,,1.8,1
+S0584,Secondary,Male,17,Rural,6,3,1400.0,Received,None,No,Secondary,One,4,Yes,4,3,2,5,55,87,77,Low,38.0,,1
+S0585,University,Male,21,Rural,9,3,2230.0,Not received,None,No,None,One,1,No,5,3,2,4,57,92,86,None,,2.33,0
+S0586,Secondary,Male,13,Rural,5,2,1960.0,Received,Scholarship,Yes,,Both,3,No,5,3,3,5,68,96,100,None,58.0,,0
+S0587,University,Male,22,Rural,7,1,2310.0,Not received,None,No,Primary,One,4,Yes,4,3,3,1,85,87,98,None,,3.6,0
+S0588,University,Female,19,Rural,8,2,1770.0,Not received,Loan,No,Secondary,Both,2,Yes,1,5,1,3,33,78,73,None,,0.93,1
+S0589,Secondary,Female,15,Rural,5,1,1800.0,Received,None,Yes,Secondary,One,4,Yes,2,3,4,,66,92,91,None,62.0,,0
+S0590,Primary,Male,9,Rural,9,7,1600.0,Received,None,No,Primary,One,5,No,1,3,4,4,68,94,94,None,56.0,,0
+S0591,Primary,Male,9,Rural,6,3,2530.0,Not received,None,No,Primary,Both,3,No,3,3,4,4,59,91,91,Low,46.0,,0
+S0592,Primary,Female,12,Rural,7,2,1880.0,Not received,Scholarship,No,None,One,3,No,4,4,2,3,40,95,89,None,33.0,,1
+S0593,University,Female,22,Rural,8,3,1630.0,Received,Loan,No,Secondary,Both,3,No,2,3,3,4,27,72,81,High,,0.0,1
+S0594,University,Female,22,Rural,4,3,1020.0,Received,Loan,No,,Both,1,Yes,1,5,2,4,60,92,80,None,,2.0,0
+S0595,Primary,Female,11,Rural,4,3,3080.0,Not received,Scholarship,No,Tertiary,Both,3,Yes,4,4,,5,67,92,93,High,65.0,,0
+S0596,University,Male,22,Urban,10,5,2010.0,Not received,Loan,No,None,One,2,Yes,3,5,5,5,53,92,77,High,,2.0,0
+S0597,University,Female,20,Rural,7,2,1460.0,Not received,Loan,No,None,None,3,No,2,4,3,2,41,81,76,Low,,1.2,1
+S0598,Secondary,Female,14,Rural,2,1,1960.0,Received,None,No,None,One,3,No,2,2,2,5,39,89,81,High,36.0,,1
+S0599,University,Female,20,Rural,11,4,1040.0,Received,Loan,Yes,None,None,2,Yes,2,2,3,1,42,95,78,None,,2.53,0
+S0600,Secondary,Female,15,Urban,6,3,1190.0,Received,None,No,Primary,None,3,No,1,3,2,1,42,87,79,None,33.0,,1
+S0601,Primary,Male,7,Rural,11,3,1060.0,Received,None,No,Secondary,None,3,No,1,1,3,3,42,93,95,Low,44.0,,0
+S0602,University,Male,21,Urban,5,1,1790.0,Received,Scholarship,No,Primary,One,2,Yes,5,5,,2,59,85,89,High,,1.8,1
+S0603,Secondary,Female,14,Rural,3,1,1800.0,Received,None,No,Primary,One,5,No,3,3,3,4,43,86,83,None,50.0,,0
+S0604,Secondary,Female,16,Rural,8,6,2150.0,Not received,Scholarship,No,Secondary,Both,4,No,5,2,4,2,69,94,97,None,54.0,,0
+S0605,Primary,Female,7,Rural,7,5,,Not received,None,No,Primary,One,4,No,2,5,2,3,59,87,91,None,29.0,,1
+S0606,Primary,Female,7,Rural,4,2,3040.0,Not received,None,No,Tertiary,One,5,Yes,5,3,3,5,87,100,98,Low,70.0,,0
+S0607,Primary,Male,8,Urban,8,4,2270.0,Received,Scholarship,No,None,One,4,No,3,2,2,2,53,83,89,None,26.0,,1
+S0608,University,Male,22,Rural,5,0,2830.0,Not received,Scholarship,No,Primary,None,5,Yes,4,4,4,5,79,96,85,None,,3.87,0
+S0609,Secondary,Female,16,Rural,3,1,1540.0,Received,None,No,Secondary,One,2,No,4,4,3,2,69,100,90,Low,71.0,,0
+S0610,University,Female,22,Rural,3,0,2130.0,Not received,Loan,Yes,Tertiary,None,1,No,2,1,3,4,33,84,78,High,,1.07,1
+S0611,Secondary,Female,15,Rural,4,2,1950.0,Received,None,No,None,One,4,No,3,5,2,4,60,93,100,None,58.0,,0
+S0612,Primary,Female,10,Rural,10,3,1460.0,Received,Scholarship,No,None,None,2,Yes,5,2,4,,82,99,93,Low,63.0,,0
+S0613,University,Female,21,Rural,8,4,2200.0,Not received,None,No,Secondary,Both,4,Yes,4,3,3,5,63,88,83,None,,3.8,0
+S0614,University,Female,21,Urban,10,5,2660.0,Not received,None,Yes,Tertiary,,5,Yes,5,2,4,4,72,87,84,Low,,3.8,0
+S0615,Secondary,Male,17,Rural,4,2,1180.0,Received,None,No,None,One,4,No,2,1,3,2,39,82,77,Low,30.0,,1
+S0616,Secondary,Female,13,Urban,4,2,1400.0,Not received,None,No,Secondary,Both,1,No,5,4,2,3,29,75,74,High,21.0,,1
+S0617,University,Female,23,Urban,6,2,2150.0,Received,Scholarship,Yes,Primary,None,2,Yes,4,3,5,3,54,87,73,Low,,2.53,0
+S0618,Primary,Female,7,Urban,6,4,2660.0,Not received,None,No,None,One,2,Yes,4,2,4,,78,100,92,Low,70.0,,0
+S0619,Secondary,Female,16,Rural,6,2,1570.0,Not received,None,No,Secondary,None,4,Yes,5,2,2,1,80,95,98,,51.0,,0
+S0620,Primary,Male,11,Rural,7,5,1360.0,Received,None,No,Primary,Both,1,No,5,3,,2,50,81,79,None,31.0,,1
+S0621,Primary,Female,8,Rural,9,3,1930.0,Not received,Scholarship,No,Secondary,Both,4,No,3,4,1,2,50,93,95,None,37.0,,1
+S0622,University,Male,20,Urban,7,3,2120.0,Not received,None,Yes,Primary,None,3,Yes,5,3,5,4,86,100,100,Low,,4.0,0
+S0623,University,Female,19,Rural,3,0,2720.0,Not received,None,No,Primary,Both,4,Yes,,4,1,3,64,82,83,Low,,2.33,0
+S0624,University,Female,19,Rural,6,0,2620.0,Not received,None,No,None,One,3,Yes,4,1,3,3,36,79,80,None,,1.93,1
+S0625,University,Male,20,Urban,8,3,1710.0,Received,Loan,Yes,,One,4,Yes,3,3,1,2,58,94,92,None,,3.0,0
+S0626,Secondary,Female,16,Urban,4,1,2540.0,Received,None,No,Secondary,Both,3,Yes,3,3,2,4,50,90,77,None,49.0,,0
+S0627,Primary,Female,7,Urban,8,5,1960.0,Received,None,No,Primary,,3,No,3,4,3,3,56,90,84,Low,51.0,,0
+S0628,University,Female,19,Rural,4,2,2790.0,Received,Loan,Yes,Tertiary,Both,3,Yes,3,5,5,4,59,79,90,Low,,3.4,0
+S0629,University,Female,20,Rural,7,3,1210.0,Not received,Loan,No,None,None,3,No,3,2,2,5,47,80,82,None,,2.26,0
+S0630,University,Female,22,Urban,8,5,1020.0,Received,Loan,No,Secondary,One,4,No,1,5,3,5,45,82,99,None,,1.13,1
+S0631,Secondary,Male,15,Rural,6,3,1750.0,Received,Scholarship,No,None,One,4,No,3,3,2,3,62,98,88,None,49.0,,0
+S0632,Primary,Female,11,Rural,7,3,1180.0,Received,None,No,Primary,Both,2,No,4,1,2,3,37,89,79,Low,25.0,,1
+S0633,Primary,Female,11,Rural,5,2,1540.0,Received,None,No,None,One,1,No,3,1,1,2,44,80,87,None,11.0,,1
+S0634,Primary,Female,12,Urban,6,1,1850.0,Received,None,No,Primary,One,5,No,3,2,3,1,58,88,88,None,38.0,,1
+S0635,Secondary,Male,17,Rural,9,4,1280.0,Received,None,No,Primary,One,3,Yes,1,4,3,3,56,93,81,None,46.0,,0
+S0636,University,Female,23,Urban,11,7,1800.0,Not received,Loan,No,Primary,None,4,No,3,3,5,4,57,85,97,Low,,2.4,0
+S0637,University,Female,21,Urban,8,3,1870.0,Received,Loan,No,Primary,One,3,Yes,5,3,4,4,63,87,94,Low,,3.14,0
+S0638,Secondary,Female,14,Urban,6,3,2220.0,Not received,Scholarship,Yes,Primary,Both,2,No,4,5,2,4,46,89,82,Low,42.0,,0
+S0639,Primary,Male,9,Rural,4,2,1960.0,Not received,Scholarship,No,Secondary,One,4,Yes,5,3,3,4,81,92,95,None,59.0,,0
+S0640,Primary,Female,7,Rural,6,2,2040.0,Not received,None,No,None,One,,No,5,2,1,1,79,100,100,None,73.0,,0
+S0641,Primary,Male,11,Rural,6,2,1440.0,Received,None,No,None,One,4,No,1,3,,3,58,100,87,None,44.0,,0
+S0642,University,Female,23,Urban,5,2,3090.0,Not received,Scholarship,No,Primary,Both,2,Yes,5,3,3,3,80,95,95,None,,3.87,0
+S0643,University,Male,19,Rural,7,4,1690.0,Received,None,No,Tertiary,None,5,Yes,1,3,4,3,61,84,89,High,,3.73,0
+S0644,University,Female,21,Urban,8,5,3500.0,Not received,Loan,No,Primary,Both,3,Yes,5,5,3,3,54,91,77,Low,,2.67,0
+S0645,Primary,Female,10,Rural,9,5,1400.0,Received,None,No,Primary,None,4,Yes,3,1,5,1,85,98,90,Low,68.0,,0
+S0646,University,Female,21,Urban,6,4,,Not received,None,No,Tertiary,Both,4,Yes,5,1,5,4,84,88,96,Low,,3.93,0
+S0647,Secondary,Female,13,Rural,12,8,1080.0,Received,Scholarship,No,Primary,None,3,No,1,3,3,1,51,97,78,None,40.0,,0
+S0648,University,Male,21,Rural,6,2,1580.0,Received,Scholarship,Yes,None,One,2,Yes,3,3,3,4,61,94,88,None,,3.07,0
+S0649,University,Male,22,Rural,4,1,2130.0,Not received,None,No,Secondary,Both,4,Yes,3,4,4,3,66,82,91,Low,,3.0,0
+S0650,University,Male,20,Rural,4,3,1800.0,Not received,None,Yes,None,Both,1,No,4,5,1,2,39,72,75,None,,0.6,1
+S0651,University,Female,24,Urban,5,2,1580.0,Received,Loan,No,Secondary,None,3,Yes,3,5,1,1,45,69,92,None,,2.53,0
+S0652,Secondary,Female,17,Rural,10,4,1150.0,Not received,None,No,None,None,5,Yes,3,2,4,3,67,91,92,Low,55.0,,0
+S0653,Secondary,Female,15,Rural,5,2,1900.0,Received,None,No,Secondary,Both,1,Yes,4,4,2,1,40,86,82,None,28.0,,1
+S0654,Secondary,Female,15,Urban,5,2,2450.0,Not received,Scholarship,No,Secondary,One,4,No,3,2,4,2,67,85,85,High,56.0,,0
+S0655,Primary,Female,12,Urban,4,2,2670.0,Not received,None,No,None,Both,1,Yes,5,3,2,3,60,83,95,None,36.0,,1
+S0656,University,Female,21,Rural,8,4,1590.0,Not received,None,Yes,Tertiary,None,3,No,4,2,2,1,50,79,81,None,,1.07,1
+S0657,Secondary,Female,13,Rural,5,2,2080.0,Not received,None,No,None,Both,3,No,1,2,3,1,65,86,86,None,46.0,,0
+S0658,University,Male,22,Rural,8,5,1210.0,Not received,None,No,Primary,None,2,No,4,5,2,1,35,83,89,None,,1.4,1
+S0659,Secondary,Female,15,Rural,5,2,1500.0,Received,None,No,Primary,None,1,Yes,4,4,4,2,66,92,88,Low,47.0,,0
+S0660,University,Female,24,Urban,7,1,1430.0,Received,None,Yes,None,None,5,Yes,3,2,3,4,63,84,75,Low,,2.4,0
+S0661,University,Female,26,Urban,7,5,2020.0,Received,Loan,Yes,None,Both,2,Yes,4,5,3,4,39,81,73,Low,,2.13,0
+S0662,University,Female,20,Rural,4,3,2750.0,Not received,None,No,Primary,Both,2,No,5,3,3,3,69,90,87,High,,3.07,0
+S0663,University,Male,22,Rural,7,1,1200.0,Received,Loan,No,Primary,Both,2,Yes,4,3,5,3,68,88,80,Low,,3.4,0
+S0664,Secondary,Female,15,Rural,6,4,2260.0,Not received,None,No,Primary,One,3,Yes,5,5,1,4,58,83,82,None,49.0,,0
+S0665,Secondary,Female,15,Urban,4,3,1600.0,Not received,Scholarship,No,None,One,,Yes,4,3,2,2,65,95,100,None,59.0,,0
+S0666,Secondary,Male,14,Urban,6,4,2880.0,Not received,None,No,Primary,One,5,No,3,1,,5,81,89,96,High,74.0,,0
+S0667,Secondary,Male,16,Urban,4,1,1820.0,Received,None,No,None,Both,1,Yes,3,,3,,83,97,87,High,63.0,,0
+S0668,Secondary,Female,16,Urban,2,0,3140.0,Not received,None,No,None,One,5,Yes,3,4,,2,59,89,82,Low,49.0,,0
+S0669,University,Female,23,Urban,6,3,1520.0,Received,None,Yes,Secondary,One,2,Yes,4,,2,2,64,83,93,High,,3.2,0
+S0670,Secondary,Male,15,Urban,10,5,1130.0,Not received,None,No,None,One,4,Yes,3,4,5,,76,100,90,Low,62.0,,0
+S0671,University,Male,20,Rural,4,3,1770.0,Received,Scholarship,No,None,Both,2,No,3,4,2,2,76,91,94,None,,3.27,0
+S0672,Primary,Male,10,Rural,9,4,2350.0,Received,None,No,,Both,3,Yes,1,2,3,3,56,87,85,None,28.0,,1
+S0673,Primary,Female,12,Rural,4,1,2610.0,Not received,None,No,Tertiary,None,5,No,5,1,5,3,87,92,91,High,74.0,,0
+S0674,Secondary,Male,14,Rural,7,4,1860.0,Not received,None,No,None,,3,Yes,3,3,3,4,56,80,80,None,34.0,,1
+S0675,University,Female,21,Rural,4,2,2380.0,Not received,Loan,No,Secondary,None,5,Yes,2,3,3,4,53,83,82,High,,2.53,0
+S0676,Secondary,Female,16,Urban,10,4,2720.0,Received,None,No,Primary,One,2,Yes,5,3,4,4,81,96,90,High,80.0,,0
+S0677,Secondary,Female,14,Urban,9,4,1400.0,Not received,None,No,Secondary,One,5,Yes,2,4,2,3,47,79,75,None,39.0,,1
+S0678,Primary,Male,11,Rural,5,1,1290.0,Not received,Scholarship,No,None,One,,Yes,3,4,3,3,43,82,88,None,21.0,,1
+S0679,Primary,Male,10,Rural,9,6,1050.0,Received,None,Yes,None,One,4,No,4,5,4,5,56,86,96,High,33.0,,1
+S0680,Secondary,Female,17,Urban,6,4,1960.0,Received,None,No,None,One,1,Yes,4,4,3,2,63,95,88,Low,57.0,,0
+S0681,Secondary,Female,16,Rural,4,3,3500.0,Not received,Scholarship,No,Secondary,One,3,No,3,2,5,2,65,82,84,Low,63.0,,0
+S0682,Secondary,Female,17,Rural,6,3,2630.0,Not received,Scholarship,No,,One,4,Yes,2,2,5,1,76,95,91,Low,68.0,,0
+S0683,University,Male,22,Rural,7,3,2200.0,Not received,Loan,No,None,One,5,Yes,5,4,4,2,64,82,79,None,,2.67,0
+S0684,University,Female,25,Urban,5,4,2250.0,Not received,Loan,No,Secondary,None,5,Yes,5,2,3,5,79,95,95,High,,4.0,0
+S0685,Secondary,Male,16,Urban,6,2,1330.0,Received,None,No,None,One,4,Yes,4,2,4,4,64,88,89,High,46.0,,0
+S0686,Secondary,Female,14,Urban,5,1,2560.0,Not received,Scholarship,No,Tertiary,Both,4,Yes,5,2,5,3,78,94,98,Low,79.0,,0
+S0687,Primary,Male,12,Rural,7,2,2970.0,Received,None,No,None,Both,3,Yes,3,2,5,3,77,96,100,Low,61.0,,0
+S0688,Primary,Female,11,Rural,8,4,1290.0,Received,None,No,None,Both,3,Yes,4,2,2,4,41,86,81,None,32.0,,1
+S0689,Secondary,Male,17,Rural,4,2,2320.0,Received,None,No,Tertiary,Both,3,Yes,5,1,3,2,78,100,90,Low,70.0,,0
+S0690,University,Female,26,Urban,6,1,3040.0,Received,None,No,Tertiary,Both,5,Yes,4,2,4,5,60,81,91,Low,,3.93,0
+S0691,Secondary,Female,16,Urban,6,4,2380.0,Received,None,No,Secondary,One,3,No,4,3,1,3,51,92,88,High,45.0,,0
+S0692,Secondary,Female,16,Rural,6,2,2040.0,Received,Scholarship,No,Primary,Both,2,No,1,3,1,3,46,96,76,None,35.0,,1
+S0693,Primary,Male,11,Rural,5,3,1040.0,Received,None,No,None,Both,2,No,2,5,2,3,42,88,86,Low,27.0,,1
+S0694,University,Female,21,Rural,6,3,2720.0,Received,None,No,Primary,One,2,Yes,5,2,3,3,62,88,80,High,,3.0,0
+S0695,Secondary,Female,16,Rural,6,4,1960.0,Not received,None,No,None,One,1,No,5,4,5,5,69,96,100,Low,50.0,,0
+S0696,Secondary,Male,13,Urban,7,3,1970.0,Not received,Scholarship,No,Secondary,One,4,No,2,2,4,3,69,92,88,High,56.0,,0
+S0697,Secondary,Female,17,Rural,6,1,1610.0,Received,None,No,Primary,Both,4,No,1,1,4,3,49,78,80,Low,29.0,,1
+S0698,Secondary,Female,15,Urban,8,5,1390.0,Received,None,No,None,One,3,Yes,5,4,1,3,77,100,94,None,47.0,,0
+S0699,University,Female,25,Urban,8,5,2270.0,Received,Loan,No,None,One,3,Yes,5,5,5,1,64,85,93,None,,2.87,0
+S0700,Secondary,Female,16,Urban,4,2,3500.0,Not received,None,No,Tertiary,Both,5,Yes,4,4,2,4,53,88,80,Low,65.0,,0
+S0701,Secondary,Female,13,Rural,5,2,1610.0,Received,Scholarship,No,Primary,Both,1,No,3,3,,2,59,92,93,Low,53.0,,0
+S0702,University,Female,22,Urban,9,3,1880.0,Not received,Scholarship,No,None,None,1,Yes,4,3,3,1,51,97,92,High,,2.67,0
+S0703,Primary,Male,8,Urban,9,5,1530.0,Received,Scholarship,No,,None,2,No,1,3,2,4,47,89,100,Low,28.0,,1
+S0704,Primary,Female,7,Rural,6,3,1910.0,Received,None,No,Primary,Both,5,No,2,2,5,2,58,93,81,Low,47.0,,0
+S0705,University,Female,21,Rural,6,3,1560.0,Not received,Loan,Yes,None,One,1,Yes,5,4,1,3,68,89,92,None,,2.54,0
+S0706,University,Female,20,Urban,6,3,2620.0,Not received,Loan,Yes,Secondary,Both,,No,3,2,4,4,77,95,94,Low,,3.73,0
+S0707,Primary,Female,9,Rural,6,3,1660.0,Received,None,No,Primary,One,3,No,1,2,3,2,23,83,83,Low,24.0,,1
+S0708,University,Male,21,Urban,6,3,2250.0,Received,Loan,No,,Both,1,No,2,2,4,5,49,84,92,Low,,3.07,0
+S0709,Secondary,Male,17,Rural,8,4,1310.0,Received,None,No,Primary,None,2,Yes,3,3,4,,56,93,98,None,64.0,,0
+S0710,Secondary,Male,14,Urban,9,3,1820.0,Received,None,No,None,One,4,Yes,4,4,3,1,48,87,94,Low,36.0,,1
+S0711,Secondary,Female,17,Urban,4,2,1710.0,Received,Scholarship,No,Primary,One,4,No,2,3,3,1,62,96,86,None,56.0,,0
+S0712,Secondary,Female,14,Rural,7,5,1750.0,Not received,Scholarship,No,None,One,5,No,4,4,2,4,40,87,73,High,36.0,,1
+S0713,Secondary,Female,14,Rural,4,0,1830.0,Received,None,No,,Both,3,Yes,5,3,3,4,42,97,80,Low,45.0,,0
+S0714,Secondary,Female,15,Urban,6,3,1760.0,Not received,None,No,None,One,3,No,5,4,3,4,66,100,89,Low,50.0,,0
+S0715,Secondary,Male,15,Rural,6,1,2840.0,Received,None,No,Primary,Both,4,Yes,3,3,5,2,34,87,72,High,40.0,,0
+S0716,Secondary,Male,13,Rural,3,2,1800.0,Received,None,No,None,None,2,No,1,3,2,,43,87,84,Low,19.0,,1
+S0717,University,Female,21,Rural,5,3,1430.0,Received,Loan,No,Primary,One,3,Yes,3,4,2,,48,78,79,Low,,2.2,0
+S0718,Secondary,Female,13,Rural,4,2,1500.0,Received,None,Yes,Tertiary,None,4,No,1,3,4,4,69,86,89,,54.0,,0
+S0719,Primary,Female,8,Urban,10,7,960.0,Received,None,Yes,Secondary,One,4,No,3,4,3,3,54,94,86,Low,32.0,,1
+S0720,Secondary,Female,14,Rural,6,2,1670.0,Received,Scholarship,No,Primary,Both,3,No,4,1,2,3,59,97,89,None,53.0,,0
+S0721,University,Female,22,Rural,7,3,1720.0,Received,Loan,Yes,Secondary,None,2,Yes,2,3,1,2,58,89,86,None,,2.86,0
+S0722,University,Female,22,Rural,5,0,1720.0,Not received,None,No,Primary,Both,2,Yes,2,,1,3,51,79,69,None,,2.27,0
+S0723,Secondary,Male,14,Rural,7,0,3500.0,Received,None,Yes,Secondary,One,2,Yes,5,2,4,3,82,100,93,High,84.0,,0
+S0724,Primary,Female,7,Rural,7,2,2560.0,Not received,Scholarship,No,Primary,One,4,No,3,1,4,4,77,98,93,Low,75.0,,0
+S0725,University,Male,25,Rural,7,5,2330.0,Not received,Loan,Yes,None,One,4,Yes,4,5,1,1,50,88,87,None,,2.13,0
+S0726,Primary,Male,7,Rural,8,5,2500.0,Received,None,No,None,One,3,No,5,4,3,3,80,96,95,High,73.0,,0
+S0727,University,Female,22,Rural,4,2,1880.0,Received,None,Yes,None,One,3,No,3,2,5,3,66,94,81,High,,3.4,0
+S0728,Secondary,Male,13,Rural,6,2,1460.0,Received,Scholarship,No,None,None,5,Yes,5,3,3,2,56,96,94,None,54.0,,0
+S0729,Primary,Male,11,Urban,9,5,2180.0,Not received,None,No,Secondary,One,4,No,5,1,1,3,36,82,91,None,17.0,,1
+S0730,University,Male,19,Urban,7,3,2860.0,Not received,Scholarship,No,Tertiary,None,5,Yes,5,3,5,1,77,99,100,High,,4.0,0
+S0731,Secondary,Female,14,Urban,10,5,1970.0,Received,Scholarship,No,Secondary,One,5,Yes,1,5,3,1,60,85,90,Low,42.0,,0
+S0732,Primary,Female,7,Rural,10,7,2330.0,Received,None,No,None,One,2,Yes,5,3,4,5,80,92,84,Low,54.0,,0
+S0733,University,Female,20,Rural,7,3,1240.0,Not received,Loan,No,None,One,2,No,3,3,3,3,31,70,77,Low,,0.0,1
+S0734,University,Female,24,Rural,7,3,2440.0,Not received,Scholarship,No,Secondary,None,1,Yes,4,3,3,5,45,92,82,Low,,2.6,0
+S0735,Primary,Female,9,Rural,3,2,1710.0,Received,None,No,None,One,3,Yes,5,1,3,4,83,100,100,None,62.0,,0
+S0736,Secondary,Male,17,Rural,11,6,1640.0,Received,None,No,Primary,None,3,No,2,3,1,3,46,86,83,None,30.0,,1
+S0737,University,Female,20,Rural,4,2,2040.0,Not received,Loan,Yes,Primary,One,2,Yes,3,4,3,4,63,87,87,Low,,2.8,0
+S0738,Secondary,Female,17,Urban,4,3,2370.0,Not received,None,No,Primary,One,2,Yes,4,1,4,4,79,93,85,High,73.0,,0
+S0739,Primary,Female,10,Rural,3,0,1560.0,Received,None,No,None,One,5,No,3,3,2,2,65,82,90,None,47.0,,0
+S0740,University,Female,22,Rural,5,3,1620.0,Received,None,Yes,Primary,One,4,Yes,2,4,1,2,43,67,79,None,,0.0,1
+S0741,Secondary,Female,16,Rural,3,1,2160.0,Received,None,No,Primary,None,3,No,5,2,4,2,71,100,100,Low,75.0,,0
+S0742,University,Male,22,Urban,4,1,1600.0,Received,Scholarship,No,Secondary,None,3,Yes,5,3,2,1,53,80,89,None,,1.4,1
+S0743,University,Female,20,Urban,11,5,2200.0,Received,Loan,No,Secondary,Both,4,Yes,2,3,1,3,62,75,98,Low,,2.46,0
+S0744,University,Female,22,Urban,5,3,2700.0,Received,None,No,Secondary,Both,3,Yes,5,2,5,4,59,81,87,None,,3.4,0
+S0745,Primary,Female,10,Urban,7,5,2330.0,Received,Scholarship,No,Secondary,Both,3,Yes,,1,2,3,56,88,88,Low,40.0,,0
+S0746,Secondary,Male,15,Rural,6,3,1360.0,Received,None,No,Tertiary,None,4,No,3,4,4,2,44,82,75,Low,33.0,,1
+S0747,University,Female,20,Urban,5,2,1730.0,Received,Loan,No,Primary,One,3,Yes,4,3,4,4,68,85,92,High,,2.73,0
+S0748,Secondary,Male,16,Rural,5,3,2180.0,Not received,None,No,Primary,One,3,No,3,3,1,2,38,87,78,None,26.0,,1
+S0749,University,Female,21,Urban,10,5,1290.0,Received,Scholarship,No,Primary,One,2,Yes,4,5,3,4,68,88,84,High,,3.33,0
+S0750,Primary,Female,10,Rural,4,1,2180.0,Not received,None,No,Secondary,One,,Yes,,4,2,4,60,89,90,Low,43.0,,0
+S0751,University,Male,22,Rural,8,5,2030.0,Received,Loan,No,None,One,3,No,4,3,3,,47,83,87,Low,,2.27,0
+S0752,University,Male,20,Rural,6,1,2080.0,Not received,Loan,No,None,One,3,Yes,5,4,1,2,58,86,80,None,,1.53,1
+S0753,University,Female,20,Rural,12,1,1820.0,Not received,Scholarship,No,Secondary,None,3,Yes,2,2,4,2,59,88,85,None,,2.4,0
+S0754,University,Female,20,Rural,6,3,1050.0,Received,None,No,None,None,3,No,4,5,2,3,29,78,88,None,,0.0,1
+S0755,Primary,Female,11,Rural,7,3,1550.0,Not received,Scholarship,No,Primary,One,,No,5,5,2,3,70,95,94,None,52.0,,0
+S0756,University,Female,19,Rural,10,6,1920.0,Not received,Loan,No,None,One,5,Yes,3,3,3,1,72,91,90,Low,,2.8,0
+S0757,Primary,Male,12,Rural,6,1,2060.0,Received,None,No,None,Both,5,No,4,2,4,4,94,100,100,High,96.0,,0
+S0758,Secondary,Female,15,Rural,7,2,2560.0,Not received,None,No,Primary,None,5,Yes,3,3,4,4,83,97,100,High,66.0,,0
+S0759,Primary,Male,9,Rural,5,1,2620.0,Not received,None,No,Secondary,,5,Yes,4,2,,3,81,96,100,Low,74.0,,0
+S0760,Secondary,Female,14,Urban,6,3,1300.0,Received,None,No,Primary,One,5,No,4,3,4,1,58,88,98,Low,55.0,,0
+S0761,University,Female,22,Rural,7,3,1350.0,Received,Loan,No,None,Both,1,Yes,1,5,4,3,80,92,85,Low,,3.2,0
+S0762,Secondary,Female,17,Urban,7,4,,Received,None,No,None,One,2,Yes,5,4,4,2,65,100,87,None,62.0,,0
+S0763,Secondary,Male,14,Urban,5,1,1210.0,Received,None,Yes,Primary,One,3,Yes,5,4,3,2,62,86,99,Low,44.0,,0
+S0764,University,Male,21,Urban,8,4,,Received,Loan,No,Primary,None,3,No,3,4,2,2,69,85,92,None,,2.47,0
+S0765,Secondary,Female,17,Rural,5,2,1890.0,Received,None,No,None,Both,2,Yes,2,2,3,3,66,91,78,Low,61.0,,0
+S0766,University,Female,20,Urban,4,2,1500.0,Received,None,No,None,One,1,Yes,2,2,2,4,67,82,85,None,,2.47,0
+S0767,University,Male,19,Rural,7,5,1070.0,Received,None,Yes,None,Both,2,Yes,4,5,1,5,54,88,75,Low,,1.4,1
+S0768,Primary,Female,10,Urban,4,3,2840.0,Not received,None,No,Secondary,Both,5,Yes,4,1,4,,72,90,99,High,56.0,,0
+S0769,Primary,Male,9,Urban,5,3,2150.0,Not received,None,No,None,One,4,No,4,2,2,3,83,92,100,Low,64.0,,0
+S0770,Secondary,Male,13,Urban,4,1,3500.0,Received,None,No,Secondary,Both,3,Yes,5,2,2,5,60,92,98,High,68.0,,0
+S0771,University,Male,21,Urban,8,3,1740.0,Received,None,Yes,Primary,Both,3,Yes,3,4,1,3,84,97,100,Low,,4.0,0
+S0772,University,Female,19,Rural,8,6,1820.0,Received,None,Yes,Secondary,One,2,Yes,5,5,1,4,54,78,75,Low,,1.0,1
+S0773,University,Male,19,Rural,5,3,2640.0,Received,Loan,No,Tertiary,One,4,Yes,3,5,3,4,58,77,83,High,,1.87,1
+S0774,University,Female,22,Urban,3,2,1740.0,Received,Scholarship,No,Secondary,One,,Yes,5,3,4,4,64,87,83,High,,4.0,0
+S0775,University,Male,20,Urban,6,2,1910.0,Received,Loan,No,Secondary,Both,3,No,4,5,1,1,52,80,85,Low,,1.67,1
+S0776,Secondary,Female,16,Rural,10,8,940.0,Received,None,No,None,None,5,No,3,,2,4,66,84,92,High,34.0,,1
+S0777,University,Female,19,Rural,6,3,2330.0,Received,None,Yes,Primary,One,3,Yes,4,3,3,3,75,83,81,Low,,3.2,0
+S0778,Primary,Female,9,Urban,9,4,1950.0,Received,Scholarship,No,None,One,4,No,4,3,5,3,63,94,97,High,56.0,,0
+S0779,University,Female,22,Rural,5,3,2280.0,Received,None,No,,One,5,Yes,4,2,5,4,85,100,93,Low,,4.0,0
+S0780,University,Female,19,Rural,9,4,2110.0,Received,Loan,No,Secondary,One,5,Yes,2,4,3,3,59,80,80,Low,,1.6,1
+S0781,Secondary,Male,16,Urban,7,2,2820.0,Received,None,No,Secondary,One,5,No,4,1,3,2,56,91,87,Low,68.0,,0
+S0782,Secondary,Female,16,Rural,4,2,1950.0,Received,Scholarship,No,None,Both,1,Yes,4,,2,4,46,87,79,None,40.0,,0
+S0783,Secondary,Female,17,Rural,4,1,1580.0,Received,Scholarship,No,None,One,3,No,4,4,2,3,52,81,96,None,34.0,,1
+S0784,Primary,Female,12,Rural,6,2,2540.0,Not received,None,No,Primary,Both,5,No,4,1,3,2,69,100,92,Low,54.0,,0
+S0785,Secondary,Male,15,Rural,6,1,1300.0,Received,None,No,Secondary,One,3,No,4,3,4,3,55,100,84,Low,57.0,,0
+S0786,University,Male,19,Rural,6,4,2380.0,Received,Scholarship,No,Primary,Both,3,Yes,5,3,4,4,53,86,75,None,,3.87,0
+S0787,Primary,Female,8,Rural,5,4,3500.0,Not received,None,No,Primary,Both,,No,3,1,4,2,78,100,100,High,79.0,,0
+S0788,Secondary,Female,14,Urban,7,4,2800.0,Not received,None,No,Tertiary,None,5,No,5,1,4,3,59,96,100,Low,70.0,,0
+S0789,University,Female,25,Rural,10,6,1530.0,Received,None,Yes,Primary,One,2,Yes,4,5,3,2,61,79,90,High,,1.47,1
+S0790,University,Male,21,Rural,5,4,,Not received,None,No,Secondary,One,2,No,4,3,1,3,41,72,76,High,,0.8,1
+S0791,Primary,Female,7,Rural,6,3,1310.0,Received,None,No,Secondary,None,4,No,2,4,5,2,51,94,87,None,36.0,,1
+S0792,University,Female,19,Rural,5,3,1860.0,Received,None,Yes,Primary,Both,5,Yes,3,3,3,2,54,84,84,,,1.87,1
+S0793,University,Female,20,Rural,5,4,1600.0,Received,None,No,Primary,None,3,Yes,3,5,4,1,74,91,96,High,,3.0,0
+S0794,Primary,Female,12,Rural,9,2,1220.0,Received,Scholarship,No,None,One,4,No,3,4,3,1,41,95,85,High,32.0,,1
+S0795,University,Female,22,Rural,5,3,1570.0,Received,Loan,No,Secondary,None,2,Yes,2,4,4,2,61,84,84,None,,2.07,0
+S0796,Secondary,Female,16,Rural,8,2,2760.0,Not received,None,No,Secondary,Both,2,No,2,1,3,2,58,85,85,Low,56.0,,0
+S0797,University,Male,20,Rural,6,1,2100.0,Received,None,No,Secondary,Both,4,No,3,4,4,3,58,71,86,,,1.53,1
+S0798,Primary,Female,12,Rural,5,3,2250.0,Received,Scholarship,No,Primary,Both,4,No,4,4,3,3,40,91,83,Low,25.0,,1
+S0799,University,Male,20,Rural,4,3,1760.0,Received,None,No,Primary,Both,3,No,4,,1,4,65,84,78,Low,,2.87,0
+S0800,Primary,Male,12,Rural,8,3,850.0,Not received,None,No,Primary,One,5,No,2,3,3,3,80,94,97,None,58.0,,0
+S0801,University,Male,22,Rural,4,1,3130.0,Not received,Scholarship,No,Tertiary,Both,1,Yes,4,2,1,3,56,76,82,None,,2.07,0
+S0802,Secondary,Female,16,Rural,5,2,2320.0,Received,None,No,None,One,2,Yes,2,4,1,3,44,80,87,High,32.0,,1
+S0803,Primary,Female,9,Rural,5,0,2180.0,Received,None,No,Secondary,One,3,No,4,2,4,3,53,88,98,Low,43.0,,0
+S0804,Secondary,Female,15,Rural,7,4,1450.0,Received,None,No,Primary,None,2,No,2,4,3,2,33,84,89,High,27.0,,1
+S0805,University,Female,19,Rural,5,2,2000.0,Received,Loan,No,None,One,3,Yes,5,2,2,4,61,88,81,Low,,3.33,0
+S0806,Primary,Male,11,Rural,4,1,1600.0,Received,None,No,None,One,5,No,1,4,4,4,63,92,84,Low,45.0,,0
+S0807,Secondary,Male,13,Rural,7,3,2000.0,Received,Scholarship,No,Secondary,Both,3,No,4,2,3,3,80,100,86,Low,70.0,,0
+S0808,Secondary,Male,15,Urban,6,2,1890.0,Not received,None,No,Primary,Both,2,No,5,3,2,,52,92,87,Low,40.0,,0
+S0809,University,Male,19,Urban,6,1,1750.0,Received,Scholarship,Yes,Primary,None,3,Yes,4,2,5,2,66,99,96,High,,3.67,0
+S0810,Secondary,Male,16,Urban,4,2,2260.0,Not received,None,No,Primary,None,3,No,5,2,1,1,70,100,85,None,60.0,,0
+S0811,Primary,Female,11,Rural,6,2,1910.0,Received,None,No,None,One,2,No,2,4,1,1,53,84,87,None,22.0,,1
+S0812,Secondary,Male,17,Rural,8,3,1910.0,Received,Scholarship,No,Primary,None,4,No,5,5,5,4,71,96,100,High,80.0,,0
+S0813,University,Female,20,Urban,7,4,2900.0,Not received,None,Yes,Secondary,Both,4,Yes,5,2,5,5,85,90,100,Low,,3.93,0
+S0814,University,Female,23,Rural,8,5,2410.0,Not received,Scholarship,No,None,Both,4,No,2,4,4,1,78,94,90,High,,2.93,0
+S0815,Secondary,Female,13,Rural,7,4,1470.0,Received,None,No,Primary,Both,4,No,3,3,3,3,50,89,88,Low,29.0,,1
+S0816,Primary,Male,10,Rural,6,1,1580.0,Received,Scholarship,No,Primary,One,,No,1,1,3,2,90,100,90,None,74.0,,0
+S0817,University,Female,20,Urban,10,5,1310.0,Received,Scholarship,Yes,None,One,5,Yes,1,5,3,3,50,87,78,Low,,1.47,1
+S0818,Secondary,Female,15,Urban,8,3,2270.0,Received,Scholarship,No,Primary,Both,1,No,5,3,2,2,63,85,82,Low,40.0,,0
+S0819,Secondary,Male,16,Rural,5,0,1430.0,Not received,None,Yes,Tertiary,One,5,Yes,4,4,4,4,71,90,97,Low,68.0,,0
+S0820,University,Female,21,Urban,8,1,1870.0,Received,Scholarship,No,Tertiary,One,3,Yes,3,2,3,4,57,96,91,None,,3.13,0
+S0821,Primary,Male,8,Urban,5,2,1660.0,Not received,None,No,Secondary,One,3,Yes,4,2,3,,73,100,100,Low,72.0,,0
+S0822,Secondary,Female,13,Urban,6,4,1570.0,Received,None,No,Secondary,None,5,Yes,3,4,1,3,48,89,89,,47.0,,0
+S0823,Primary,Female,11,Rural,5,3,1460.0,Received,None,No,Primary,Both,5,No,5,5,2,4,62,91,81,None,45.0,,0
+S0824,University,Female,20,Rural,5,1,2630.0,Not received,Loan,Yes,Primary,One,3,Yes,2,4,4,4,88,95,100,None,,3.93,0
+S0825,University,Male,20,Rural,7,5,,Received,None,Yes,None,None,2,Yes,4,3,4,3,78,94,87,None,,3.73,0
+S0826,University,Male,21,Urban,4,3,,Not received,None,No,Primary,Both,3,Yes,3,1,2,3,47,93,77,None,,2.8,0
+S0827,Secondary,Female,15,Rural,4,1,3500.0,Not received,None,Yes,Secondary,Both,4,Yes,,,4,2,58,95,82,Low,46.0,,0
+S0828,University,Male,22,Urban,8,5,1280.0,Received,Scholarship,No,None,One,2,No,4,1,3,3,68,92,92,Low,,3.33,0
+S0829,University,Female,21,Rural,4,2,2120.0,Received,None,No,Primary,One,2,Yes,2,4,4,3,39,79,77,Low,,1.13,1
+S0830,University,Female,20,Rural,5,2,2070.0,Received,None,No,Tertiary,One,4,Yes,4,4,,1,63,84,84,None,,2.4,0
+S0831,Secondary,Male,13,Rural,4,3,2070.0,Received,None,Yes,Secondary,One,4,Yes,3,3,4,4,66,96,76,High,49.0,,0
+S0832,Secondary,Male,13,Urban,7,4,1770.0,Not received,None,No,Primary,One,3,No,3,2,5,3,53,87,89,None,47.0,,0
+S0833,Secondary,Female,17,Rural,9,4,,Received,None,No,None,One,2,Yes,3,4,3,3,44,82,82,None,28.0,,1
+S0834,Secondary,Female,17,Urban,11,6,1140.0,Received,None,No,None,One,2,No,1,5,3,4,27,75,81,Low,31.0,,1
+S0835,University,Male,20,Rural,5,2,2040.0,Not received,Scholarship,No,None,Both,2,Yes,2,4,2,4,32,78,70,None,,1.27,1
+S0836,Secondary,Female,16,Rural,7,3,700.0,Not received,None,No,Primary,One,3,No,1,4,1,3,56,84,85,None,34.0,,1
+S0837,Primary,Female,10,Rural,5,3,1610.0,Received,None,No,Primary,Both,4,Yes,4,3,3,3,71,86,100,High,51.0,,0
+S0838,University,Male,22,Rural,6,2,2420.0,Not received,None,No,None,One,4,Yes,3,4,3,,84,100,93,Low,,3.93,0
+S0839,Secondary,Female,15,Rural,9,4,1360.0,Received,None,Yes,Primary,One,1,Yes,5,4,2,5,35,84,90,None,45.0,,0
+S0840,Secondary,Male,17,Urban,4,2,1540.0,Received,None,No,None,None,3,No,2,3,4,3,58,94,82,Low,50.0,,0
+S0841,Primary,Male,7,Urban,9,2,1770.0,Received,Scholarship,No,Primary,Both,2,No,3,2,2,2,67,93,92,None,45.0,,0
+S0842,University,Female,22,Urban,4,0,1550.0,Received,Scholarship,No,Tertiary,None,4,Yes,5,5,5,3,45,76,81,High,,2.33,0
+S0843,Secondary,Female,14,Rural,8,4,1160.0,Received,Scholarship,No,None,None,2,No,4,2,2,2,50,83,94,None,36.0,,1
+S0844,Primary,Female,7,Urban,11,5,1060.0,Received,None,No,Primary,None,4,Yes,5,3,4,3,73,96,98,Low,55.0,,0
+S0845,Secondary,Female,15,Rural,6,5,1390.0,Received,None,No,Secondary,None,5,Yes,1,3,2,3,43,83,80,None,40.0,,0
+S0846,Secondary,Male,17,Rural,7,4,1290.0,Received,None,No,None,One,4,Yes,1,4,4,3,48,87,82,None,38.0,,1
+S0847,Primary,Female,11,Rural,9,4,1510.0,Received,None,No,None,None,1,No,4,1,2,3,36,80,76,Low,11.0,,1
+S0848,Secondary,Male,14,Rural,10,6,1230.0,Not received,None,No,Primary,None,2,No,2,4,3,4,41,85,81,None,25.0,,1
+S0849,Secondary,Male,16,Rural,5,1,2060.0,Not received,None,No,,Both,4,No,4,4,5,5,62,85,96,Low,62.0,,0
+S0850,Primary,Female,10,Rural,4,2,1710.0,Received,None,No,Secondary,Both,2,Yes,4,2,5,2,74,100,93,Low,64.0,,0
+S0851,Secondary,Male,14,Rural,3,1,1750.0,Received,None,No,Secondary,One,5,No,2,1,5,4,65,100,94,High,68.0,,0
+S0852,Primary,Female,11,Rural,8,4,1560.0,Received,Scholarship,No,None,Both,2,Yes,5,4,2,1,62,90,81,High,47.0,,0
+S0853,Primary,Female,10,Rural,7,3,2410.0,Received,None,No,Secondary,Both,4,No,4,4,3,1,47,85,72,Low,38.0,,1
+S0854,Secondary,Male,16,Rural,7,5,1950.0,Received,None,No,Secondary,One,4,No,3,,4,1,43,88,82,Low,29.0,,1
+S0855,University,Female,21,Urban,9,4,1820.0,Received,Loan,No,None,One,5,No,3,4,2,5,77,85,89,None,,3.07,0
+S0856,Primary,Female,12,Rural,10,3,1200.0,Received,Scholarship,No,None,One,3,No,5,,5,5,63,83,91,None,47.0,,0
+S0857,Primary,Female,12,Urban,6,2,1470.0,Received,None,No,Tertiary,One,3,No,4,2,4,4,72,100,91,None,53.0,,0
+S0858,Primary,Male,10,Rural,4,1,2480.0,Not received,None,No,Primary,One,2,Yes,4,3,1,3,49,84,92,None,32.0,,1
+S0859,Secondary,Male,15,Urban,9,4,2940.0,Not received,None,No,Secondary,None,4,Yes,5,4,3,1,86,97,90,Low,80.0,,0
+S0860,Secondary,Female,14,Rural,9,6,1390.0,Not received,Scholarship,No,Tertiary,None,4,No,4,3,1,1,54,94,75,Low,47.0,,0
+S0861,Primary,Female,8,Urban,4,2,2860.0,Not received,None,No,Tertiary,Both,5,Yes,3,3,4,1,59,89,85,Low,55.0,,0
+S0862,Secondary,Female,14,Rural,5,2,1940.0,Received,None,No,None,One,5,Yes,5,1,1,1,80,86,91,None,55.0,,0
+S0863,Secondary,Female,14,Rural,7,3,2130.0,Not received,None,No,None,One,3,Yes,4,5,2,3,66,89,98,High,52.0,,0
+S0864,Primary,Female,9,Rural,7,2,1060.0,Received,Scholarship,No,None,None,2,No,3,5,3,1,55,88,93,Low,19.0,,1
+S0865,Secondary,Female,13,Rural,7,2,1950.0,Received,Scholarship,No,Primary,One,2,No,1,3,3,,63,87,74,None,44.0,,0
+S0866,Secondary,Female,17,Urban,5,1,1540.0,Received,None,No,Primary,One,4,No,5,3,4,4,54,100,83,Low,59.0,,0
+S0867,Primary,Female,8,Urban,6,3,2070.0,Received,None,No,Secondary,One,4,Yes,3,1,5,3,72,98,91,High,77.0,,0
+S0868,University,Male,21,Rural,6,3,3040.0,Not received,Scholarship,No,Secondary,Both,4,Yes,5,4,3,2,47,82,77,Low,,2.13,0
+S0869,Primary,Male,7,Rural,7,4,1940.0,Not received,None,No,None,One,5,No,4,4,3,5,54,96,98,Low,39.0,,1
+S0870,Secondary,Male,14,Rural,5,2,2940.0,Received,None,No,Secondary,Both,5,Yes,2,2,1,2,61,96,100,None,57.0,,0
+S0871,Primary,Female,9,Rural,5,3,1750.0,Received,None,No,Primary,One,3,Yes,2,4,,3,82,93,100,High,63.0,,0
+S0872,Secondary,Female,14,Rural,7,2,2200.0,Not received,None,No,Primary,Both,3,No,3,4,1,1,66,90,96,High,43.0,,0
+S0873,Primary,Female,11,Rural,7,3,1570.0,Received,None,No,Primary,Both,5,Yes,4,2,2,3,72,96,94,Low,62.0,,0
+S0874,Secondary,Male,15,Rural,7,1,890.0,Received,None,No,None,,4,No,3,4,4,4,47,91,85,High,35.0,,1
+S0875,Primary,Female,7,Rural,10,6,1500.0,Received,None,No,Primary,None,4,Yes,3,2,4,3,63,94,81,High,56.0,,0
+S0876,Secondary,Male,14,Urban,6,1,2870.0,Received,None,No,Primary,One,4,Yes,5,3,4,4,81,94,96,Low,73.0,,0
+S0877,Secondary,Male,13,Rural,5,3,1560.0,Received,None,No,Primary,None,4,No,2,5,3,2,30,88,81,None,35.0,,1
+S0878,Primary,Female,12,Rural,9,5,1530.0,Received,None,No,Secondary,One,4,No,1,5,1,3,36,79,85,None,18.0,,1
+S0879,Secondary,Female,15,Urban,7,3,2090.0,Received,None,Yes,None,None,2,No,4,3,1,5,46,82,85,None,25.0,,1
+S0880,Secondary,Female,17,Urban,6,4,1800.0,Received,None,Yes,None,One,3,Yes,5,2,3,4,89,96,89,Low,79.0,,0
+S0881,Primary,Female,10,Rural,7,3,1400.0,Received,None,No,,None,2,Yes,4,3,2,4,51,93,92,High,31.0,,1
+S0882,Secondary,Male,14,Rural,6,2,1930.0,Received,Scholarship,No,Secondary,None,3,Yes,4,3,3,4,65,93,88,Low,61.0,,0
+S0883,University,Female,21,Rural,6,5,1280.0,Not received,None,No,Secondary,Both,3,Yes,4,2,3,2,86,85,100,Low,,3.74,0
+S0884,Primary,Female,12,Urban,5,1,3370.0,Received,None,No,Primary,Both,4,Yes,3,1,5,3,91,100,97,High,82.0,,0
+S0885,Secondary,Male,14,Urban,7,1,1900.0,Received,None,Yes,None,Both,,Yes,4,3,4,3,71,94,87,Low,63.0,,0
+S0886,Secondary,Male,13,Rural,5,3,1540.0,Received,None,Yes,Primary,Both,4,No,,4,3,4,57,95,87,Low,53.0,,0
+S0887,University,Male,19,Urban,9,5,1620.0,Received,Loan,Yes,None,One,2,Yes,3,5,2,1,58,93,85,None,,1.67,1
+S0888,Primary,Female,11,Urban,6,1,2270.0,Not received,None,No,None,One,3,Yes,5,3,3,5,72,91,99,High,65.0,,0
+S0889,Primary,Female,10,Rural,9,5,1560.0,Received,None,No,Primary,One,4,Yes,2,2,3,2,75,92,98,Low,48.0,,0
+S0890,University,Female,25,Rural,3,0,2350.0,Not received,None,No,None,None,1,Yes,2,4,,4,54,81,82,None,,0.0,1
+S0891,University,Female,26,Rural,6,3,2070.0,Not received,Scholarship,No,Primary,One,1,No,5,4,2,5,64,84,92,None,,2.47,0
+S0892,Secondary,Male,14,Rural,9,6,1780.0,Received,None,No,Primary,,3,No,1,2,4,4,34,88,77,High,30.0,,1
+S0893,Primary,Male,7,Urban,8,4,3350.0,Not received,Scholarship,No,Tertiary,Both,5,Yes,5,1,5,3,81,99,100,High,98.0,,0
+S0894,University,Female,19,Rural,6,3,1500.0,Not received,None,Yes,None,None,3,Yes,2,3,5,2,72,79,99,Low,,3.07,0
+S0895,Secondary,Female,16,Rural,6,1,1960.0,Not received,None,No,None,One,3,Yes,1,2,4,3,65,89,85,None,55.0,,0
+S0896,Secondary,Female,14,Urban,6,3,1990.0,Received,Scholarship,No,Secondary,One,5,Yes,3,2,4,3,62,88,80,High,68.0,,0
+S0897,Primary,Male,10,Urban,6,5,2220.0,Received,Scholarship,No,Secondary,None,5,No,5,2,3,3,60,91,94,Low,67.0,,0
+S0898,University,Female,20,Urban,9,4,1180.0,Received,Scholarship,No,None,One,1,Yes,2,5,1,4,29,70,71,Low,,0.0,1
+S0899,Primary,Male,12,Rural,9,3,1530.0,Received,Scholarship,No,Primary,One,5,No,3,2,5,3,72,88,87,High,66.0,,0
+S0900,Secondary,Female,16,Rural,7,2,1370.0,Received,Scholarship,Yes,Secondary,None,3,No,3,3,2,2,48,86,85,None,35.0,,1
+S0901,Secondary,Female,15,Urban,8,3,,Received,None,No,Secondary,Both,4,Yes,5,3,1,2,80,88,93,None,64.0,,0
+S0902,Primary,Male,7,Rural,9,6,2490.0,Not received,Scholarship,No,Primary,Both,5,Yes,4,2,4,3,70,95,94,Low,62.0,,0
+S0903,Secondary,Female,14,Urban,7,3,1660.0,Not received,Scholarship,No,Tertiary,Both,4,No,2,3,5,3,67,89,97,Low,48.0,,0
+S0904,Secondary,Female,17,Rural,5,2,1890.0,Received,None,No,Tertiary,Both,4,Yes,5,3,5,3,66,94,93,None,59.0,,0
+S0905,Primary,Female,11,Urban,6,2,2880.0,Not received,None,No,Secondary,Both,4,No,3,3,2,3,56,86,84,High,45.0,,0
+S0906,Primary,Female,10,Urban,6,3,1970.0,Received,None,No,Primary,One,3,Yes,2,5,4,4,58,82,95,None,58.0,,0
+S0907,Secondary,Male,17,Urban,8,2,1650.0,Received,Scholarship,Yes,None,One,5,Yes,4,3,4,1,74,90,84,None,55.0,,0
+S0908,Secondary,Male,16,Rural,6,0,1760.0,Received,None,No,Secondary,One,5,Yes,3,4,3,4,59,88,91,Low,59.0,,0
+S0909,Primary,Male,9,Urban,2,1,2630.0,Received,None,No,None,Both,3,Yes,5,1,3,3,55,94,88,Low,53.0,,0
+S0910,Secondary,Female,15,Rural,7,3,1830.0,Received,None,No,None,Both,3,Yes,5,1,5,4,40,85,74,None,42.0,,0
+S0911,University,Male,19,Rural,7,5,1580.0,Not received,Scholarship,Yes,None,Both,5,No,4,4,4,4,80,90,96,Low,,3.27,0
+S0912,Primary,Female,12,Rural,10,6,1290.0,Received,Scholarship,No,None,One,3,No,2,4,4,4,63,88,86,Low,51.0,,0
+S0913,University,Male,20,Rural,8,4,1910.0,Received,Loan,No,Primary,None,4,Yes,3,2,,4,54,83,82,None,,2.33,0
+S0914,University,Female,20,Urban,9,7,2490.0,Not received,Scholarship,No,Primary,Both,3,Yes,5,1,5,3,82,92,93,High,,4.0,0
+S0915,University,Male,19,Rural,9,2,1760.0,Received,Loan,No,Secondary,None,4,No,3,4,2,1,62,89,84,,,2.2,0
+S0916,Primary,Male,8,Rural,9,4,2880.0,Not received,Scholarship,No,None,Both,2,No,4,2,3,3,35,89,83,Low,27.0,,1
+S0917,Primary,Male,12,Rural,6,2,2130.0,Received,Scholarship,No,None,,4,No,4,5,3,4,51,86,82,Low,35.0,,1
+S0918,University,Female,22,Urban,6,4,1950.0,Received,None,No,Secondary,One,4,Yes,4,5,,3,28,70,80,Low,,1.6,1
+S0919,University,Female,20,Rural,4,2,2370.0,Received,Loan,No,Primary,Both,5,Yes,4,3,2,1,63,85,95,None,,3.07,0
+S0920,University,Male,19,Urban,8,5,1830.0,Received,Loan,No,,None,4,Yes,4,4,4,4,53,91,95,High,,3.2,0
+S0921,University,Male,25,Rural,6,3,1700.0,Received,Scholarship,No,Secondary,None,4,Yes,1,3,2,4,72,83,89,Low,,2.4,0
+S0922,University,Male,22,Urban,6,2,1740.0,Received,None,No,Primary,Both,2,No,5,2,3,5,62,89,93,Low,,3.47,0
+S0923,University,Female,19,Urban,3,1,1910.0,Received,None,No,Primary,One,2,Yes,2,2,,1,55,76,74,None,,2.47,0
+S0924,University,Male,21,Rural,7,2,1280.0,Received,Loan,No,Secondary,Both,3,No,3,,2,3,60,87,82,None,,2.53,0
+S0925,University,Female,21,Urban,5,1,2520.0,Not received,Scholarship,No,Primary,Both,3,Yes,4,1,4,3,61,83,73,Low,,2.87,0
+S0926,Secondary,Male,14,Rural,4,1,2180.0,Received,Scholarship,No,Secondary,,4,No,1,4,4,3,61,92,89,Low,42.0,,0
+S0927,Secondary,Female,16,Rural,9,4,3260.0,Not received,None,No,Primary,One,5,Yes,3,5,2,2,74,87,91,Low,60.0,,0
+S0928,University,Female,22,Rural,6,2,3500.0,Not received,Loan,No,Tertiary,One,4,Yes,5,2,4,5,76,88,99,Low,,4.0,0
+S0929,University,Male,20,Rural,6,5,2250.0,Received,Loan,No,None,Both,4,Yes,3,5,2,4,31,70,80,None,,1.13,1
+S0930,University,Female,21,Urban,5,2,2240.0,Received,Scholarship,Yes,Secondary,Both,4,Yes,5,2,3,2,57,85,74,Low,,3.53,0
+S0931,Primary,Female,10,Rural,6,4,,Not received,None,No,None,One,4,No,2,4,4,,65,100,94,None,47.0,,0
+S0932,Primary,Female,7,Urban,3,2,3270.0,Not received,Scholarship,No,Secondary,Both,4,Yes,5,3,5,4,70,100,86,High,68.0,,0
+S0933,Primary,Male,8,Rural,7,4,1830.0,Not received,None,No,,One,2,No,3,4,3,5,94,93,95,None,62.0,,0
+S0934,Secondary,Female,13,Urban,11,6,2240.0,Not received,None,No,Primary,None,4,No,4,1,2,5,61,91,81,Low,43.0,,0
+S0935,Primary,Male,11,Urban,6,3,2340.0,Not received,None,No,Primary,Both,5,Yes,4,2,2,1,63,99,94,High,57.0,,0
+S0936,Secondary,Female,15,Rural,7,2,1960.0,Received,None,No,None,One,2,No,4,3,3,5,43,82,82,None,25.0,,1
+S0937,Secondary,Male,17,Urban,9,3,2580.0,Not received,None,No,Primary,Both,5,Yes,4,2,5,5,89,100,98,High,85.0,,0
+S0938,Primary,Female,12,Rural,8,5,,Not received,None,No,Secondary,Both,4,No,5,1,5,,67,95,85,Low,75.0,,0
+S0939,University,Male,19,Urban,4,1,2620.0,Not received,None,Yes,Secondary,One,3,Yes,3,3,2,2,77,87,94,None,,3.8,0
+S0940,Primary,Female,7,Rural,3,1,2230.0,Not received,None,Yes,Tertiary,Both,4,Yes,5,4,3,2,63,91,89,None,50.0,,0
+S0941,Primary,Female,9,Rural,6,2,2600.0,Not received,None,No,None,One,4,No,4,3,3,5,55,88,86,Low,50.0,,0
+S0942,Secondary,Female,14,Urban,12,6,,Received,Scholarship,No,Primary,One,4,Yes,4,2,1,1,73,84,92,Low,46.0,,0
+S0943,University,Female,21,Urban,7,3,1740.0,Received,None,No,None,One,2,Yes,4,3,,1,31,73,71,High,,1.73,1
+S0944,Primary,Male,9,Urban,5,1,3320.0,Not received,Scholarship,Yes,Primary,Both,4,Yes,5,1,,3,73,94,94,High,76.0,,0
+S0945,Primary,Male,11,Rural,4,2,1950.0,Not received,None,No,Secondary,Both,5,No,4,2,4,2,64,96,100,None,55.0,,0
+S0946,Primary,Female,12,Urban,6,2,2780.0,Received,None,No,Tertiary,Both,5,Yes,2,1,4,2,65,94,88,Low,66.0,,0
+S0947,Secondary,Female,16,Rural,7,1,1900.0,Not received,Scholarship,No,Primary,Both,5,Yes,4,3,3,4,77,87,93,Low,61.0,,0
+S0948,Primary,Female,8,Rural,3,2,1170.0,Received,None,No,Secondary,One,4,No,2,2,3,2,61,92,82,,39.0,,1
+S0949,Primary,Female,12,Urban,9,5,1220.0,Received,Scholarship,No,Primary,Both,3,No,5,3,2,4,56,90,97,High,42.0,,0
+S0950,Secondary,Male,13,Rural,3,2,2010.0,Received,None,No,Primary,One,4,Yes,4,3,3,3,57,83,95,Low,47.0,,0
+S0951,University,Female,24,Rural,8,4,1580.0,Received,Loan,No,Secondary,Both,4,Yes,3,3,3,3,57,74,86,High,,1.93,1
+S0952,Secondary,Male,17,Rural,7,4,,Received,None,No,None,One,3,No,3,4,4,3,64,95,97,Low,41.0,,0
+S0953,Primary,Female,7,Rural,12,7,950.0,Received,None,No,None,One,5,No,5,1,5,5,73,92,97,Low,70.0,,0
+S0954,Secondary,Female,15,Urban,10,6,3020.0,Not received,None,No,Primary,Both,4,Yes,4,2,5,5,89,100,76,Low,78.0,,0
+S0955,Primary,Male,12,Rural,5,1,2750.0,Received,None,No,Primary,Both,2,No,5,1,4,,64,92,86,Low,56.0,,0
+S0956,Primary,Male,11,Rural,6,5,1510.0,Received,None,No,None,,3,No,4,1,5,5,63,91,100,None,62.0,,0
+S0957,Primary,Male,8,Rural,7,3,1520.0,Received,None,No,None,Both,5,No,4,4,5,3,73,91,89,Low,56.0,,0
+S0958,University,Female,22,Rural,6,3,3020.0,Not received,None,Yes,Secondary,Both,1,Yes,4,3,1,3,60,83,96,None,,2.27,0
+S0959,University,Female,19,Rural,9,7,1760.0,Not received,Loan,Yes,None,,3,Yes,1,2,2,4,59,97,93,Low,,3.2,0
+S0960,Secondary,Female,14,Rural,5,3,2550.0,Not received,None,No,Primary,Both,3,Yes,2,4,4,3,46,85,76,Low,44.0,,0
+S0961,Secondary,Male,17,Rural,5,4,1970.0,Not received,None,No,Primary,Both,4,Yes,1,3,4,2,56,85,90,Low,62.0,,0
+S0962,University,Female,19,Rural,6,3,1300.0,Received,Loan,No,Secondary,One,3,Yes,5,1,,2,34,71,81,Low,,1.53,1
+S0963,Secondary,Female,16,Rural,6,3,1670.0,Received,None,No,None,Both,3,No,1,1,3,2,64,92,83,None,62.0,,0
+S0964,Secondary,Female,14,Rural,3,1,1800.0,Received,None,No,Primary,One,5,No,2,4,5,5,64,94,88,Low,58.0,,0
+S0965,Primary,Male,10,Rural,6,3,1540.0,Received,None,No,Primary,Both,2,No,2,3,5,2,49,90,91,Low,32.0,,1
+S0966,Primary,Male,11,Urban,8,5,1100.0,Received,Scholarship,No,Primary,None,4,No,4,2,4,4,86,92,97,High,71.0,,0
+S0967,Primary,Female,10,Rural,12,7,1610.0,Received,None,No,Primary,None,3,Yes,5,4,5,3,82,100,99,High,79.0,,0
+S0968,University,Female,23,Rural,8,6,1510.0,Received,Scholarship,No,Secondary,One,1,Yes,4,5,1,4,28,71,73,Low,,0.0,1
+S0969,Primary,Male,11,Rural,2,1,3430.0,Not received,None,No,None,Both,3,No,5,2,5,4,83,99,94,High,84.0,,0
+S0970,University,Female,22,Rural,9,3,3030.0,Not received,Scholarship,Yes,Primary,Both,4,Yes,5,3,4,4,40,77,85,None,,1.6,1
+S0971,Secondary,Female,14,Urban,6,3,2940.0,Not received,None,No,Tertiary,Both,5,Yes,3,3,4,3,57,82,82,High,52.0,,0
+S0972,Secondary,Female,17,Rural,8,2,1560.0,Not received,None,No,None,One,2,No,1,1,4,,59,89,98,Low,41.0,,0
+S0973,Primary,Male,9,Urban,8,5,2220.0,Not received,None,No,Secondary,,5,Yes,5,3,1,3,58,90,99,None,52.0,,0
+S0974,Primary,Female,9,Rural,5,3,2040.0,Not received,Scholarship,No,None,Both,4,Yes,3,,3,5,64,96,84,Low,52.0,,0
+S0975,University,Female,20,Rural,4,1,1710.0,Not received,Loan,No,None,One,3,Yes,4,2,3,5,76,83,86,Low,,3.33,0
+S0976,Secondary,Female,15,Urban,6,0,1710.0,Received,Scholarship,Yes,None,None,3,Yes,5,4,4,3,59,95,74,None,47.0,,0
+S0977,University,Male,20,Urban,4,3,2540.0,Received,Loan,No,None,Both,3,Yes,5,3,3,2,62,92,91,Low,,3.67,0
+S0978,Secondary,Male,16,Urban,3,1,2810.0,Received,None,No,None,One,2,No,4,1,4,3,58,77,89,High,47.0,,0
+S0979,Primary,Female,7,Urban,4,1,2180.0,Not received,Scholarship,No,Secondary,Both,3,Yes,3,1,2,4,81,96,100,High,73.0,,0
+S0980,Secondary,Female,13,Rural,7,4,2170.0,Received,None,No,None,One,2,Yes,4,4,2,4,74,98,94,Low,66.0,,0
+S0981,University,Female,20,Urban,5,2,1990.0,Received,None,No,Secondary,One,3,Yes,3,4,2,3,66,95,100,Low,,4.0,0
+S0982,University,Female,22,Urban,8,4,3420.0,Received,Loan,No,Primary,One,3,Yes,5,1,2,2,59,82,80,High,,2.93,0
+S0983,Secondary,Male,13,Rural,12,4,1090.0,Not received,None,No,None,,4,No,5,3,5,3,56,99,85,Low,47.0,,0
+S0984,Primary,Female,12,Rural,8,4,2030.0,Not received,None,No,Primary,Both,5,Yes,3,1,3,3,76,98,100,Low,66.0,,0
+S0985,University,Female,22,Urban,9,3,3480.0,Not received,None,No,Secondary,Both,1,Yes,2,5,5,3,79,89,98,High,,3.8,0
+S0986,Secondary,Male,14,Rural,5,2,1610.0,Not received,None,No,Primary,One,5,No,3,3,4,3,59,96,83,High,53.0,,0
+S0987,Secondary,Male,13,Urban,6,2,2760.0,Not received,None,No,Secondary,One,4,Yes,5,3,1,2,59,97,77,None,55.0,,0
+S0988,Primary,Male,8,Urban,6,2,1090.0,Received,Scholarship,No,Primary,One,2,Yes,2,1,1,1,70,98,98,None,53.0,,0
+S0989,University,Female,24,Urban,11,7,1520.0,Not received,Loan,No,Secondary,None,1,Yes,5,,1,5,72,84,91,Low,,2.8,0
+S0990,University,Female,20,Rural,5,2,2940.0,Not received,Scholarship,No,Primary,Both,3,Yes,5,5,4,4,88,98,93,High,,4.0,0
+S0991,Secondary,Male,15,Rural,6,3,2550.0,Received,None,No,Primary,None,1,Yes,3,2,2,1,46,91,79,Low,25.0,,1
+S0992,Secondary,Female,13,Rural,6,4,1510.0,Received,None,No,Primary,None,4,No,4,5,4,3,46,79,98,High,30.0,,1
+S0993,Secondary,Female,17,Urban,10,3,1450.0,Received,Scholarship,No,Primary,One,2,No,5,4,3,4,54,92,85,Low,44.0,,0
+S0994,Secondary,Female,15,Urban,4,0,1930.0,Not received,None,No,None,One,3,Yes,5,2,4,3,73,91,89,Low,71.0,,0
+S0995,Secondary,Female,15,Urban,5,2,3500.0,Not received,None,No,Secondary,Both,1,Yes,5,3,5,5,75,88,95,Low,76.0,,0
+S0996,Primary,Female,10,Rural,8,4,1220.0,Received,None,No,None,One,4,No,3,3,2,2,58,84,83,None,35.0,,1
+S0997,University,Male,20,Rural,3,1,1630.0,Received,Scholarship,Yes,Primary,None,2,Yes,3,3,2,3,59,93,97,None,,2.74,0
+S0998,University,Female,19,Urban,4,2,3500.0,Received,None,Yes,Tertiary,Both,5,Yes,5,1,5,2,64,78,88,High,,3.53,0
+S0999,Secondary,Female,17,Urban,8,4,1290.0,Received,Scholarship,No,None,None,3,No,4,4,3,3,57,93,96,Low,54.0,,0
+S1000,Primary,Female,10,Rural,3,1,2360.0,Received,Scholarship,No,Tertiary,Both,3,No,1,1,3,3,60,96,94,High,59.0,,0
